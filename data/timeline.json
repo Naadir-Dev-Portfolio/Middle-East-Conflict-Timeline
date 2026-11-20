@@ -4,7 +4,7 @@
   "description": "Detailed coverage from 2026-02-28 onward, with major precursor events from 2020 onward and expanded Israel/Palestine/Lebanon/Yemen context.",
   "granularity": "Major independently verifiable escalation, retaliation, diplomatic, legal, maritime, leadership, ceasefire and deadline events; not missile-by-missile.",
   "timezone": "Europe/London",
-  "updated_at": "2026-11-05",
+  "updated_at": "2026-11-20",
   "calendar_end": "2028-12-31",
   "initial_event_id": "2026-02-28-us-israel-war-begins",
   "methodology_notes": [
@@ -11418,6 +11418,375 @@
       "search_aliases": ["Trump loses midterms", "Trump midterm defeat", "Republicans lose Congress", "Democrats win House and Senate", "US midterm elections 2026", "Vance blames Iran war", "Iran war worth it", "post-midterm Iran remarks"],
       "reviewed_at": "2026-11-05",
       "research_note": "This single point groups the 3 November election with Trump's and Vance's 4 November reactions. Control of both chambers and Trump's remarks are corroborated by Reuters and AP. The war's exact share of responsibility for the result is not independently quantifiable. No distinct new Trump Iran-policy announcement on 5 November was established in the reporting reviewed."
+    },
+    {
+      "id": "2026-11-08-eisenkot-receives-government-mandate",
+      "date_start": "2026-11-08",
+      "title": "Herzog gives Eisenkot the first mandate to form Israel's next government",
+      "summary": "President Isaac Herzog formally tasks opposition leader Gadi Eisenkot with forming a government after 67 incoming Knesset members recommend him, compared with 46 backing Benjamin Netanyahu. The mandate opens coalition negotiations; it does not appoint Eisenkot prime minister or immediately remove Netanyahu's caretaker administration.",
+      "context": "This is the first formal government-formation step following the election in which Netanyahu's bloc lost its majority. The parties recommending Eisenkot do not automatically constitute a governing coalition, since they disagree on cooperation with Arab-led and ultra-Orthodox parties.",
+      "details": [
+        "Herzog presented the appointment on 8 November at the President's Residence. Eisenkot, leader of Yashar, initially had 28 days to form a government, with a possible 14-day extension. He called for a national emergency government and appealed to parties outside his existing opposition bloc.",
+        "AP reported the president's choice on 7 November; the formal ceremony followed the next day. The distinction matters: a recommendation or mandate is a constitutional opportunity to negotiate, rather than proof that a new parliamentary majority has agreed to take office."
+      ],
+      "theatres": ["Israel"],
+      "actors": ["Isaac Herzog", "Gadi Eisenkot", "Yashar", "Benjamin Netanyahu", "Knesset"],
+      "category": ["elections", "leadership", "domestic_politics", "government_formation"],
+      "verification": "legal_diplomatic",
+      "importance": 4,
+      "theme": "context",
+      "sources": [
+        {
+          "publisher": "Israeli Ministry of Foreign Affairs / President's Office",
+          "title": "President Herzog tasks Leader of the Yashar party Gadi Eisenkot with forming a government",
+          "url": "https://www.gov.il/en/pages/president-herzog-tasks-gadi-eisenkot-with-forming-a-government-8-nov-2026"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "title": "Eisenkot tasked with forming government, vows creative and unconventional path to emergency coalition",
+          "url": "https://www.timesofisrael.com/eisenkot-gets-nod-to-form-government-vows-unconventional-acts-in-time-of-emergency/"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Israel's president taps opposition candidate Eisenkot to form a government, in setback for Netanyahu",
+          "url": "https://apnews.com/article/75934bfce1f2f2e43e1823de3761b12d"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=xPqkxkiYGMo",
+          "caption": "Reuters interviews Israeli residents after Eisenkot is selected to try to form a government, 8 November 2026.",
+          "credit": "Reuters"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-10-27-netanyahu-bloc-loses-majority",
+          "type": "implementation",
+          "label": "Election result leads to government-formation mandate",
+          "summary": "The formal mandate follows the completed election count and Herzog's consultations with the newly elected factions.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["Eisenkot mandate", "Eizenkot government", "Herzog 67 recommendations", "Israel coalition talks", "Netanyahu caretaker"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "Uses the formal appointment date, 8 November, rather than the preceding announcement. This entry records the mandate, not the installation of a successor government."
+    },
+    {
+      "id": "2026-11-09-trump-holds-off-major-iran-strikes",
+      "date_start": "2026-11-09",
+      "title": "Trump holds off wider Iran strikes after Qatar talks, retaining the naval blockade",
+      "summary": "After meeting Qatar's prime minister, Trump says he will hold off fresh military strikes against Iran for the time being, following appeals from Gulf states. He says the U.S. naval blockade will continue. Washington and Tehran remain apart on the sequencing of shipping, sanctions and nuclear negotiations.",
+      "context": "The statement changes the immediate prospect of a major offensive after the midterms. It is a declaration of intent rather than a negotiated ceasefire, and limited military incidents had continued during the diplomatic exchanges.",
+      "details": [
+        "Reuters reported Trump's position after White House talks with Qatari Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani on 9 November. Trump cited requests from Qatar, Saudi Arabia, the UAE, Bahrain and Kuwait, while maintaining economic pressure through the blockade of Iranian shipping.",
+        "The pause followed a further limited U.S. strike on 6 November, which Trump described as targeting an Iranian air-defence installation; Iranian media reported explosions around Suza on Qeshm Island. AP identified those as the first U.S. strikes after the midterm vote.",
+        "Iran continued to demand concessions before nuclear negotiations, while U.S. officials disputed its terms. The distinction between deferring a large offensive and reaching an agreement is central to interpreting this stage of the war."
+      ],
+      "theatres": ["United States", "Iran", "Qatar", "Strait of Hormuz", "Persian Gulf"],
+      "actors": ["Donald Trump", "Sheikh Mohammed bin Abdulrahman Al Thani", "Qatar", "United States", "Iran", "Gulf states"],
+      "category": ["diplomacy", "official_statement", "naval_blockade", "military", "negotiations"],
+      "verification": "official_claim",
+      "importance": 4,
+      "theme": "signals",
+      "sources": [
+        {
+          "publisher": "Reuters via MarketScreener",
+          "title": "Trump says he will hold off on fresh Iran strikes for now",
+          "url": "https://in.marketscreener.com/news/trump-to-meet-iran-war-mediator-qatar-no-imminent-deal-seen-to-end-the-war-ce785fd3da8cf725"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "US military carries out new targeted strikes on Iran as Tehran's leaders weigh mediator's proposals",
+          "url": "https://apnews.com/article/iran-war-nuclear-program-negotiations-trump-53ed5d271b9aef6f880aebc133ea6a55"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "With shifting Iran rhetoric following US elections, Trump leaves Mideast in limbo about path ahead",
+          "url": "https://apnews.com/article/02378df1ec3073d2c0f8f162e697d181"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-11-03-republicans-lose-congress-iran-war-fallout",
+          "type": "contextual_thread",
+          "label": "Post-midterm military decision",
+          "summary": "The announcement followed the electoral setback and regional appeals for restraint. This connects the documented political and diplomatic sequence without attributing the decision to a single cause.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["Trump holds off strikes", "Qatar prime minister White House November 9", "blockade continues", "Suza Qeshm November 6", "post-midterm Iran policy"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "The classification concerns Trump's announced policy, not a guarantee that attacks would cease. Related limited strikes and diplomatic follow-ups are consolidated to avoid a separate point for each statement."
+    },
+    {
+      "id": "2026-11-13-iea-oil-surplus-diesel-shortage",
+      "date_start": "2026-11-13",
+      "title": "IEA forecasts a return to oil surplus while diesel shortages persist",
+      "summary": "The IEA's November report shifts its fourth-quarter outlook from deficit to surplus as Gulf exports recover faster than demand. It forecasts supply exceeding demand by about 1.7 million barrels a day, while warning that the diesel market remains severely constrained and fuel prices remain well above pre-war levels.",
+      "context": "A recovery in crude availability does not immediately repair shortages of refined fuels. This helps explain how oil prices can ease while diesel-dependent transport and consumers continue to face high costs.",
+      "details": [
+        "The report published on 13 November estimated fourth-quarter supply at about 105 million barrels a day. Reuters reported the IEA's revised surplus forecast and its account of recovering Gulf exports, production growth outside the region and weaker demand following the conflict's price shock.",
+        "The IEA said European diesel benchmarks had fallen 11% over the period discussed in its report but, at close to $180 a barrel, remained 77% above pre-war levels. It identified continuing losses of Middle Eastern refined products and disrupted Russian exports as sources of pressure, with emergency diesel stocks helping bridge the gap.",
+        "The report also warned that attacks on shipping could undermine the recovery. Its projected quarterly surplus should therefore be read as a forecast subject to maritime risk, rather than a declaration that the energy crisis had ended."
+      ],
+      "key_facts": [
+        { "label": "Q4 balance", "value": "IEA forecast: supply about 1.7 million barrels/day above demand" },
+        { "label": "European diesel benchmark", "value": "Close to $180/barrel; 77% above pre-war levels in the report" },
+        { "label": "Measure", "value": "Wholesale benchmarks and forecasts, not UK retail pump prices" }
+      ],
+      "theatres": ["Strait of Hormuz", "Persian Gulf", "Europe", "United States", "Middle East"],
+      "actors": ["International Energy Agency", "Gulf oil exporters", "refineries", "commercial shipping"],
+      "category": ["energy", "oil_supply", "diesel", "economic_pressure", "market_outlook"],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "International Energy Agency",
+          "title": "Oil Market Report - November 2026",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        },
+        {
+          "publisher": "Reuters via MarketScreener",
+          "title": "World oil market is returning to surplus as Gulf exports recover, IEA says",
+          "url": "https://www.marketscreener.com/news/world-oil-market-is-returning-to-surplus-as-gulf-exports-recover-iea-says-ce785ed9dd8ff224"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026",
+          "caption": "IEA November 2026 Oil Market Report: public summary, supply outlook and diesel-market analysis.",
+          "credit": "International Energy Agency"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-10-02-uk-diesel-tops-two-pounds",
+          "type": "contextual_thread",
+          "label": "Crude recovery and diesel stress diverge",
+          "summary": "The later IEA assessment provides context for continued diesel pressure. Its wholesale benchmarks are different measures from the earlier UK pump-price record.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["IEA November oil report", "crude surplus diesel shortage", "diesel 77 percent", "oil supply recovery", "fuel crisis easing"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "Dated to report publication. The quarterly balance is an IEA forecast; the diesel figures are wholesale price benchmarks and do not establish a particular UK pump price."
+    },
+    {
+      "id": "2026-11-15-yemeni-retreat-bab-el-mandeb-aden",
+      "date_start": "2026-11-15",
+      "date_end": "2026-11-18",
+      "title": "Yemeni forces retreat from Bab el-Mandeb as the Saudi air campaign expands",
+      "summary": "Saudi-backed Yemeni forces announce a withdrawal from Dhubab and positions near Bab el-Mandeb to prioritise defending Aden. Maritime monitors subsequently report Houthi gains in the abandoned coastal positions. On 18 November, the Saudi-led coalition announces a major air campaign against Houthi missile and drone infrastructure.",
+      "context": "The withdrawal reverses much of the government's October coastal counteroffensive and increases pressure on Aden. Control of shore positions affects shipping risk, but a territorial advance alone does not prove that Bab el-Mandeb has closed to commercial traffic.",
+      "details": [
+        "Reuters reported the Southern Armed Forces' withdrawal announcement on 15 November and described it as a major setback for the campaign around the Red Sea's southern gateway. Forces shifted toward Aden and its approaches after Houthi gains around Taiz weakened the coastal operation.",
+        "The Joint Maritime Information Center's 19 November advisory corroborated the withdrawal date and reported that Houthis occupied abandoned coastal positions. AP separately reported government reinforcements around Tur al-Baha, an important approach to Aden, on 17 November.",
+        "AP reported the coalition's announcement of a major air attack across Houthi-held territory on 18 November. Houthi authorities said at least 17 people were killed, including at a factory in Hodeida; that casualty account was not independently established in the sources reviewed."
+      ],
+      "theatres": ["Yemen", "Bab el-Mandeb", "Red Sea", "Aden", "Taiz", "Saudi Arabia"],
+      "actors": ["Southern Armed Forces", "Yemen's internationally recognised government", "Saudi-led coalition", "Houthis", "Joint Maritime Information Center"],
+      "category": ["military", "territorial_control", "shipping", "Yemen", "air_strikes"],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Yemeni government force retreats from strait in major setback in war against Houthis",
+          "url": "https://www.investing.com/news/world-news/yemen-government-forces-withdraw-from-area-near-bab-elmandeb-strait-houthis-in-control-5027740"
+        },
+        {
+          "publisher": "Joint Maritime Information Center / UKMTO",
+          "title": "Advisory Update 115, 19 November 2026",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf?rev=f6fa43a53963463e9048425c3d80f419"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Saudi-backed forces in Yemen bolster defenses near Aden to deter Houthis",
+          "url": "https://apnews.com/article/mideast-news-israel-gaza-iran-houthis-november-17-2026-36dc900f45aa414a1b8544dce7de53fc"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Conflict in Yemen could stretch for months and US withdraws an aircraft carrier",
+          "url": "https://apnews.com/article/mideast-news-iran-bahrain-us-november-18-2026-b71b1d25f3cff987b4b125196ecb4c3a"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=KuoMu6TZB5E",
+          "caption": "Reuters report on Yemeni government forces withdrawing from the Red Sea strait to defend Aden, published 16 November UTC.",
+          "credit": "Reuters"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-10-05-yemeni-forces-retake-bab-el-mandeb-coast",
+          "type": "contextual_thread",
+          "label": "October coastal gains reversed",
+          "summary": "The November withdrawal followed the government's October attempt to recover the coastal positions seized by the Houthis.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["Dhubab withdrawal", "Bab al Mandab retreat", "Aden defence", "Tur al-Baha", "Saudi Yemen air campaign November 18"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "Groups the documented withdrawal and immediate military follow-up into one phase. Territorial control and the unverified Houthi casualty account are distinguished from the coalition's account of its targets."
+    },
+    {
+      "id": "2026-11-16-eco-backs-iran-peace-initiative",
+      "date_start": "2026-11-16",
+      "title": "Regional bloc backs mediation as Iran promotes a two-day Hormuz plan",
+      "summary": "The Economic Cooperation Organization meeting in Islamabad supports Pakistani and Qatari mediation and Iran's peace initiative. Iranian Foreign Minister Abbas Araghchi describes the proposal as a two-day plan for reopening Hormuz. The regional endorsement does not establish U.S. acceptance or an implemented ceasefire.",
+      "context": "The meeting gives the Iranian initiative wider regional diplomatic support while the dispute over sanctions, the U.S. blockade and nuclear talks remains unresolved. It is a step in mediation rather than a completed reopening of the waterway.",
+      "details": [
+        "AP reported that the ECO's joint communique supported the mediation effort and an Iranian initiative to end the war. Pakistan's Foreign Minister Ishaq Dar said diplomatic efforts would continue and that Pakistan was awaiting a U.S. response to proposals based on the June interim agreement.",
+        "Araghchi described regional support for a two-day Hormuz plan, AFP reported. The U.S. and Iran still had to agree on its terms and sequencing before any proposed timetable could take effect."
+      ],
+      "theatres": ["Iran", "Pakistan", "Qatar", "Strait of Hormuz"],
+      "actors": ["Economic Cooperation Organization", "Abbas Araghchi", "Ishaq Dar", "Pakistan", "Qatar", "Iran", "United States"],
+      "category": ["diplomacy", "negotiations", "Hormuz", "ceasefire_proposal"],
+      "verification": "legal_diplomatic",
+      "importance": 4,
+      "theme": "diplomacy",
+      "sources": [
+        {
+          "publisher": "Associated Press",
+          "title": "Pakistan vows to proceed with US-Iran diplomacy and urges Afghanistan to act on terrorism",
+          "url": "https://apnews.com/article/pakistan-economic-bloch-eco-diplomats-meeting-islamabad-fff3bfdcebb7ef084f0f29dd04d239ee"
+        },
+        {
+          "publisher": "AFP via Oman Observer",
+          "title": "Iran FM says Asian states back two-day Hormuz plan",
+          "url": "https://www.omanobserver.om/ampArticle/1199783"
+        },
+        {
+          "publisher": "TRT World",
+          "title": "Iranian FM says neighbouring states support two-day Hormuz plan",
+          "url": "https://www.youtube.com/watch?v=3hI4pkKn5Us"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=3hI4pkKn5Us",
+          "caption": "TRT World's 16 November report on ECO diplomacy and the proposed two-day Hormuz plan; the plan remained contested.",
+          "credit": "TRT World"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-09-25-iran-seven-day-hormuz-offer-trump-rejects",
+          "type": "negotiation",
+          "label": "Reopening proposal evolves from seven days to two",
+          "summary": "The later initiative continues the dispute over a conditional Hormuz reopening, with a shorter proposed implementation period rather than evidence of an accepted deal.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["ECO Islamabad", "two-day Hormuz plan", "48 hour Iran plan", "Araghchi Pakistan November 16", "regional mediation"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "AP documents the communique's general support; Araghchi's description of the specific plan remains attributed to him. No agreement by Washington or actual reopening is asserted."
+    },
+    {
+      "id": "2026-11-18-israel-central-gaza-yellow-line-raid",
+      "date_start": "2026-11-18",
+      "date_end": "2026-11-19",
+      "title": "Israeli tanks cross Gaza's Yellow Line in a rare ground raid during the ceasefire",
+      "summary": "Israeli forces enter a Hamas-controlled part of central Gaza west of the ceasefire's Yellow Line, prompting displaced Palestinians to flee near Bureij and Nuseirat. Israel says it is dismantling a threatening tunnel; Hamas calls the raid a ceasefire violation. The military announces the operation's end on 19 November.",
+      "context": "The territorial boundary was an important part of the October 2025 ceasefire arrangements. This ground incursion is distinct from the continuing pattern of airstrikes and exposes the fragility of the truce without proving that either side has formally abandoned it.",
+      "details": [
+        "Reuters reported tanks advancing along the Salah al-Din road on 18 November, with families leaving tents and shelters. The military said its operation targeted a tunnel west of the Yellow Line and that civilians had been warned to avoid the area. Hamas disputed the justification and described the displacement as an escalation.",
+        "AFP reported the following day that the Israeli military said the operation was complete. COGAT said movement could resume near Bureij and Nuseirat and that the Salah al-Din route had reopened. That announcement described the end of this particular raid, not the end of all hostilities in Gaza."
+      ],
+      "theatres": ["Gaza", "Israel"],
+      "actors": ["Israeli military", "COGAT", "Hamas", "Palestinian civilians"],
+      "category": ["military", "Gaza", "ground_operation", "ceasefire", "displacement"],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Israel launches ground operation in central Gaza, dozens flee",
+          "url": "https://www.investing.com/news/world-news/israeli-military-begins-a-new-thrust-in-gaza-kills-three-people-5035960"
+        },
+        {
+          "publisher": "AFP via CNA",
+          "title": "Israel army says completed central Gaza ground operation",
+          "url": "https://www.channelnewsasia.com/world/israel-army-completed-central-gaza-ground-operation-6565931"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=5dLZ2GAywp4",
+          "caption": "France 24 reports the ground operation near Nuseirat on 18 November, before Israel announced its completion the following day.",
+          "credit": "France 24 English"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Israel said the tunnel posed an immediate threat to its troops; Hamas said the raid violated the ceasefire.",
+          "status": "Opposing party accounts. The incursion and displacement were independently reported; neither justification nor the legal assessment is adopted as an established conclusion."
+        }
+      ],
+      "search_aliases": ["Yellow Line incursion", "Bureij Nuseirat ground raid", "Salah al-Din road", "Gaza November 18", "Israel central Gaza operation"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "Combines the operation and next-day completion announcement. Casualties from separate attacks elsewhere in Gaza are not added to a total for this raid."
+    },
+    {
+      "id": "2026-11-19-trump-iran-decision-january-first",
+      "date_start": "2026-11-19",
+      "title": "Trump points to January 1 for reassessing the Iran conflict",
+      "summary": "Trump says the United States will reassess what happens in the Iran conflict after January 1, without explaining the significance of that date. The comments extend uncertainty over possible wider military action rather than announcing a negotiated ceasefire or an order ending the blockade.",
+      "context": "The statement follows his 9 November announcement that a wider offensive would be held off for the time being. It adds another date to his shifting public timetable while the shipping and nuclear disputes remain unresolved.",
+      "details": [
+        "Reuters reported the remarks from a Fox News interview broadcast during Trump's trip to China on 19 November. Trump did not specify a new agreement, set out conditions for January or explain what action would follow that date.",
+        "Axios separately reported a decision deferred until the new year. These statements document Trump's public intentions; they do not establish that a military decision could not change or that U.S. and Iranian negotiators had agreed to suspend operations."
+      ],
+      "quote": "We’re going to have a new year coming up, and we’ll see what happens after January 1.",
+      "theatres": ["United States", "Iran", "Strait of Hormuz"],
+      "actors": ["Donald Trump", "United States", "Iran"],
+      "category": ["official_statement", "diplomacy", "military_timetable", "negotiations"],
+      "verification": "official_claim",
+      "importance": 4,
+      "theme": "signals",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Trump says US will see what happens in conflict with Iran after January 1",
+          "url": "https://www.investing.com/news/world-news/trump-says-us-will-see-what-happens-in-conflict-with-iran-after-january-1-5038649"
+        },
+        {
+          "publisher": "Axios",
+          "title": "Trump to Axios: I'm not rushing into a decision on Iran",
+          "url": "https://www.axios.com/2026/11/19/trump-iran-attacks-israel-new-year"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.axios.com/8z2aJyKHOnb5x9H4O2FGouAaW_4%3D/0x0%3A4480x2520/1920x1080/2026/11/19/1795111766325.jpeg?w=3840",
+          "caption": "Trump boarding Air Force One in Shenzhen, 19 November.",
+          "credit": "Mandel Ngan/AFP/Getty Images",
+          "source_url": "https://www.axios.com/2026/11/19/trump-iran-attacks-israel-new-year"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-11-09-trump-holds-off-major-iran-strikes",
+          "type": "contextual_thread",
+          "label": "Strike timetable shifts toward the new year",
+          "summary": "The new date follows the earlier announcement of a temporary hold on a wider offensive. Neither statement constitutes an agreed deadline or a ceasefire guarantee.",
+          "confidence": "documented"
+        }
+      ],
+      "search_aliases": ["Trump Iran January 1", "Iran decision new year", "Trump November 19", "Iran strike timetable", "not rushing into decision"],
+      "reviewed_at": "2026-11-20",
+      "research_note": "The entry records contemporaneous statements and leaves their strategic outcome open. The photograph shows Trump departing Shenzhen that day, not a military operation."
     }
   ]
 }
