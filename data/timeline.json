@@ -4,7 +4,7 @@
   "description": "Detailed coverage from 2026-02-28 onward, with major precursor events from 2020 onward and expanded Israel/Palestine/Lebanon/Yemen context.",
   "granularity": "Major independently verifiable escalation, retaliation, diplomatic, legal, maritime, leadership, ceasefire and deadline events; not missile-by-missile.",
   "timezone": "Europe/London",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-07T18:24:13+00:00",
   "calendar_end": "2028-12-31",
   "initial_event_id": "2026-02-28-us-israel-war-begins",
   "methodology_notes": [
@@ -9580,9 +9580,22 @@
         "Masoud Pezeshkian made the conditional offer before the broader U.S. strikes later on 1 September. Reuters reported his remarks from Iranian state media. He had also said the previous day that Iran remained open to negotiations.",
         "This was an Iranian negotiating position, not a jointly accepted ceasefire or a confirmed reopening of shipping. The distinction matters when tracing repeated attempts to revive the memorandum after disagreements over its implementation."
       ],
-      "theatres": ["Iran", "United States", "Kyrgyzstan", "Strait of Hormuz"],
-      "actors": ["Masoud Pezeshkian", "Iran", "United States"],
-      "category": ["diplomacy", "mou", "maritime"],
+      "theatres": [
+        "Iran",
+        "United States",
+        "Kyrgyzstan",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "Masoud Pezeshkian",
+        "Iran",
+        "United States"
+      ],
+      "category": [
+        "diplomacy",
+        "mou",
+        "maritime"
+      ],
       "verification": "official_claim",
       "importance": 4,
       "theme": "diplomacy",
@@ -9605,7 +9618,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["memorandum of understanding", "MoU", "Bishkek", "SCO", "June peace framework"],
+      "search_aliases": [
+        "memorandum of understanding",
+        "MoU",
+        "Bishkek",
+        "SCO",
+        "June peace framework"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "The offer is documented by Reuters and AP; implementation was not established. The date is the summit statement, not a new signing."
     },
@@ -9619,9 +9638,25 @@
         "CNN and EFE reported CENTCOM's announcement that strikes began at 12:00 Eastern Daylight Time, equivalent to 16:00 UTC. The command later listed air-defence, radar, maritime, mine-laying and communications targets. These descriptions identify the U.S. military's stated target set, not independently verified damage at every site.",
         "AP reported explosions across southern coastal areas and eyewitness accounts from Bandar Abbas. The wedding casualties and Iranian counterattacks are recorded separately so that the military operation, civilian-harm reports and claimed retaliation remain distinguishable."
       ],
-      "theatres": ["Iran", "United States", "Bandar Abbas", "Qeshm Island", "Strait of Hormuz"],
-      "actors": ["United States", "U.S. Central Command", "Iran", "IRGC"],
-      "category": ["military", "airstrike", "maritime", "escalation"],
+      "theatres": [
+        "Iran",
+        "United States",
+        "Bandar Abbas",
+        "Qeshm Island",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "United States",
+        "U.S. Central Command",
+        "Iran",
+        "IRGC"
+      ],
+      "category": [
+        "military",
+        "airstrike",
+        "maritime",
+        "escalation"
+      ],
       "verification": "confirmed",
       "importance": 5,
       "theme": "military",
@@ -9648,7 +9683,12 @@
           "source_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/02/us-and-iran-exchange-attacks-as-lull-in-war-appears-over"
         }
       ],
-      "search_aliases": ["September airstrikes", "radar strikes", "southern Iran", "renewed bombardment"],
+      "search_aliases": [
+        "September airstrikes",
+        "radar strikes",
+        "southern Iran",
+        "renewed bombardment"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "The timestamp follows CENTCOM's publicly reported start time. The occurrence of strikes is corroborated; military target descriptions and assessments of effectiveness remain attributed to the parties."
     },
@@ -9663,9 +9703,24 @@
         "The Iranian Red Crescent's account carried by Reuters on 3 September put the toll at four killed and 67 wounded. AP reported that Hormozgan deputy governor Ahmad Nafisi described a strike on a home hosting a wedding, with a child among the dead. Reporting placed the incident in Kuhestak, near Sirik on Iran's southern coast, on the evening of 1 September.",
         "Reuters' subsequent reporting used the Red Crescent's figure of four deaths and 67 injuries, while AP's earlier account carried a higher preliminary tally. Reuters said it could not independently verify the incident. The record therefore preserves the different accounts without treating a reported toll, intended target or legal characterization as a settled finding."
       ],
-      "theatres": ["Iran", "Kuhestak", "Sirik", "Hormozgan"],
-      "actors": ["United States", "U.S. Central Command", "Iran", "Iranian Red Crescent Society"],
-      "category": ["military", "civilian_casualties", "children", "airstrike"],
+      "theatres": [
+        "Iran",
+        "Kuhestak",
+        "Sirik",
+        "Hormozgan"
+      ],
+      "actors": [
+        "United States",
+        "U.S. Central Command",
+        "Iran",
+        "Iranian Red Crescent Society"
+      ],
+      "category": [
+        "military",
+        "civilian_casualties",
+        "children",
+        "airstrike"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "military",
@@ -9702,7 +9757,15 @@
           "source_url": "https://www.theguardian.com/world/2026/sep/02/iran-us-missile-blast-wedding"
         }
       ],
-      "search_aliases": ["wedding", "wedding party", "wedding guests", "child killed", "Sirik wedding", "Kuhistik", "Kuhestak"],
+      "search_aliases": [
+        "wedding",
+        "wedding party",
+        "wedding guests",
+        "child killed",
+        "Sirik wedding",
+        "Kuhistik",
+        "Kuhestak"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Reuters and AP are separate reporting organizations but relied on Iranian accounts for the casualty totals. Supplied imagery is identified as such. No independently verified final toll or finding about intent was located."
     },
@@ -9717,9 +9780,28 @@
         "Jordan's armed-forces statement, published by Petra on 2 September, said thirteen missiles entered its airspace, ten were destroyed and three landed in uninhabited areas, with no casualties reported. Iran described attacks on American positions in Jordan as retaliation for the U.S. strikes.",
         "Reuters also reported Iranian claims concerning Bahrain, Kuwait and Iraq. U.S. officials said preliminary assessments showed no American casualties, contradicting Iranian claims of deaths in Jordan and northern Iraq. AP reported Kuwaiti interceptions and Bahrain's statement that it had intercepted the attacks directed at it."
       ],
-      "theatres": ["Iran", "Jordan", "Bahrain", "Kuwait", "Iraq", "Persian Gulf"],
-      "actors": ["Iran", "IRGC", "United States", "Jordan", "Bahrain", "Kuwait"],
-      "category": ["military", "retaliation", "missile_attack", "drone_attack"],
+      "theatres": [
+        "Iran",
+        "Jordan",
+        "Bahrain",
+        "Kuwait",
+        "Iraq",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "Iran",
+        "IRGC",
+        "United States",
+        "Jordan",
+        "Bahrain",
+        "Kuwait"
+      ],
+      "category": [
+        "military",
+        "retaliation",
+        "missile_attack",
+        "drone_attack"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "military",
@@ -9752,7 +9834,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["tit for tat", "Camp Titin", "Aqaba", "Erbil", "September retaliation"],
+      "search_aliases": [
+        "tit for tat",
+        "Camp Titin",
+        "Aqaba",
+        "Erbil",
+        "September retaliation"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Covers the overnight 1–2 September sequence. Jordan's interception count is its official account. Claims of destroyed aircraft or American deaths are not converted into confirmed losses."
     },
@@ -9766,9 +9854,24 @@
         "The War Zone examined CENTCOM footage that appeared to show two vessels being struck. It reported that a command spokesperson referred questions about a new policy to policymakers; CENTCOM's public target list did not specifically name oil tankers.",
         "The evidence supports recording the officials' account and the military-supplied imagery. It does not independently establish the vessels' identities, cargoes, final condition or whether the reported policy deterred subsequent attacks."
       ],
-      "theatres": ["Iran", "United States", "Strait of Hormuz", "Persian Gulf"],
-      "actors": ["United States", "Iran", "Donald Trump", "U.S. Central Command"],
-      "category": ["military", "maritime", "oil_tankers", "retaliation"],
+      "theatres": [
+        "Iran",
+        "United States",
+        "Strait of Hormuz",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "United States",
+        "Iran",
+        "Donald Trump",
+        "U.S. Central Command"
+      ],
+      "category": [
+        "military",
+        "maritime",
+        "oil_tankers",
+        "retaliation"
+      ],
       "verification": "official_claim",
       "importance": 4,
       "theme": "energy",
@@ -9782,7 +9885,11 @@
           "url": "https://www.twz.com/news-features/iranian-oil-tankers-in-the-cross-hairs-of-new-u-s-campaign"
         }
       ],
-      "search_aliases": ["tanker for tanker", "Iranian tankers", "reciprocal tanker strikes"],
+      "search_aliases": [
+        "tanker for tanker",
+        "Iranian tankers",
+        "reciprocal tanker strikes"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Dated to the reported 1 September operation, not the 2 September article. The War Zone cites Axios for the policy; it is not a second independent confirmation of that decision."
     },
@@ -9797,9 +9904,24 @@
         "Bahri placed the incident at approximately 23:40 local time on 31 August, reported by the BBC as 19:40 UTC. Reuters and AFP carried the company's subsequent announcement that two seafarers had died. Bahri's initial statement did not describe the weapon or all circumstances of the attack.",
         "The BBC reported maritime-security accounts of projectile impacts on Sidr and another tanker, Senegal Prosperity. Saudi Arabia publicly attributed the Sidr attack to Iran. This is not treated as proof of a separate Iranian claim that two ships struck mines on 2 September."
       ],
-      "theatres": ["Saudi Arabia", "Oman", "Strait of Hormuz", "Philippines"],
-      "actors": ["Bahri", "Saudi Arabia", "Iran", "Filipino seafarers"],
-      "category": ["maritime", "shipping_attack", "civilian_casualties", "oil_tankers"],
+      "theatres": [
+        "Saudi Arabia",
+        "Oman",
+        "Strait of Hormuz",
+        "Philippines"
+      ],
+      "actors": [
+        "Bahri",
+        "Saudi Arabia",
+        "Iran",
+        "Filipino seafarers"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "civilian_casualties",
+        "oil_tankers"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "energy",
@@ -9817,7 +9939,14 @@
           "url": "https://currently.att.yahoo.com/att/iranian-attack-saudi-tanker-killed-173349458.html"
         }
       ],
-      "search_aliases": ["SIDR", "Sidr", "Bahri", "Filipino sailors", "Saudi tanker", "Senegal Prosperity"],
+      "search_aliases": [
+        "SIDR",
+        "Sidr",
+        "Bahri",
+        "Filipino sailors",
+        "Saudi tanker",
+        "Senegal Prosperity"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Late-reported 31 August event, appended without moving older records. The time is approximate. The crew deaths were acknowledged by the operator; the record attributes responsibility to Saudi Arabia rather than declaring an independently established finding."
     },
@@ -9831,9 +9960,21 @@
         "ABC News reported the remarks on the afternoon of 2 September. Asked how much longer the campaign would continue, Trump offered no specific duration. When questioned about remaining targets, he pointed to U.S. efforts to move ships and oil through Hormuz.",
         "The statement should not be used to infer an operational halt. Any subsequent cessation of attacks, negotiation or ceasefire requires its own evidence and event record."
       ],
-      "theatres": ["United States", "Iran", "Strait of Hormuz"],
-      "actors": ["Donald Trump", "United States", "Iran"],
-      "category": ["official_claim", "military", "maritime"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "Donald Trump",
+        "United States",
+        "Iran"
+      ],
+      "category": [
+        "official_claim",
+        "military",
+        "maritime"
+      ],
       "verification": "official_claim",
       "importance": 3,
       "theme": "signals",
@@ -9844,7 +9985,11 @@
         }
       ],
       "quote": "not too long",
-      "search_aliases": ["Trump campaign duration", "no end date", "not too long"],
+      "search_aliases": [
+        "Trump campaign duration",
+        "no end date",
+        "not too long"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Records the public statement, not a verified prediction. No exact end date was given in the cited account."
     },
@@ -9858,9 +10003,24 @@
         "At the 2 September briefing, Dujarric said the secretary-general condemned attacks on civilians and called on the parties to meet their obligations to protect them. Anadolu and Europa Press both reported the statement.",
         "The appeal warned against further escalation and called for restraint and negotiations. This entry records that diplomatic intervention, without converting the spokesperson's reference to a reported wedding strike into separate forensic confirmation of the incident."
       ],
-      "theatres": ["United Nations", "Iran", "United States", "Persian Gulf"],
-      "actors": ["António Guterres", "Stéphane Dujarric", "United Nations", "United States", "Iran"],
-      "category": ["diplomacy", "civilian_protection", "ceasefire_appeal"],
+      "theatres": [
+        "United Nations",
+        "Iran",
+        "United States",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "António Guterres",
+        "Stéphane Dujarric",
+        "United Nations",
+        "United States",
+        "Iran"
+      ],
+      "category": [
+        "diplomacy",
+        "civilian_protection",
+        "ceasefire_appeal"
+      ],
       "verification": "legal_diplomatic",
       "importance": 3,
       "theme": "diplomacy",
@@ -9883,7 +10043,11 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Guterres", "UN wedding response", "civilian protection"],
+      "search_aliases": [
+        "Guterres",
+        "UN wedding response",
+        "civilian protection"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "The public briefing was cross-checked in two news-agency accounts. It was an appeal, not a ceasefire agreement or judicial ruling."
     },
@@ -9897,9 +10061,24 @@
         "ABC News reported Iran's statement naming communications equipment, stores and aircraft hangars in Kuwait, as well as troop positions and radar in the UAE. Kuwait separately acknowledged incoming weapons and air-defence activity.",
         "AFP described the renewed attacks as occurring despite U.S. warnings of further strikes. The cited reporting did not establish the damage claimed at individual bases or an independently verified casualty total for this new wave."
       ],
-      "theatres": ["Iran", "Kuwait", "United Arab Emirates", "Persian Gulf"],
-      "actors": ["Iran", "United States", "Kuwait", "United Arab Emirates"],
-      "category": ["military", "missile_attack", "drone_attack", "retaliation"],
+      "theatres": [
+        "Iran",
+        "Kuwait",
+        "United Arab Emirates",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "Iran",
+        "United States",
+        "Kuwait",
+        "United Arab Emirates"
+      ],
+      "category": [
+        "military",
+        "missile_attack",
+        "drone_attack",
+        "retaliation"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "military",
@@ -9926,7 +10105,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Ahmed al-Jaber", "Ahmad al-Jaber", "Al Minhad", "Kuwait September 3", "tit for tat"],
+      "search_aliases": [
+        "Ahmed al-Jaber",
+        "Ahmad al-Jaber",
+        "Al Minhad",
+        "Kuwait September 3",
+        "tit for tat"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "Checked against reporting available on 3 September. The UAE-target claim is not treated as independently confirmed, and this is not a relabelling of the earlier 31 August Al Minhad claim."
     },
@@ -9940,9 +10125,27 @@
         "A 1 September Reuters review, drawing on Kpler, Vortexa and TankerTrackers.com, had reported about seven weeks without meaningful Iranian crude exports through Hormuz. That finding concerned shipments passing the blockade, not every barrel loaded, held offshore or moved through other routes.",
         "The 3 September report described constrained access to foreign currency and intermediaries charging more to handle Iranian trade. One senior source estimated roughly two months of gasoline supply remained. That reserve estimate was an attributed, unverified claim, not an independently measured countdown to fuel exhaustion."
       ],
-      "theatres": ["Iran", "United States", "Strait of Hormuz", "United Arab Emirates"],
-      "actors": ["Iran", "United States", "Reuters", "Kpler", "Vortexa", "TankerTrackers.com"],
-      "category": ["energy", "sanctions", "economic_pressure", "oil_exports", "naval_blockade"],
+      "theatres": [
+        "Iran",
+        "United States",
+        "Strait of Hormuz",
+        "United Arab Emirates"
+      ],
+      "actors": [
+        "Iran",
+        "United States",
+        "Reuters",
+        "Kpler",
+        "Vortexa",
+        "TankerTrackers.com"
+      ],
+      "category": [
+        "energy",
+        "sanctions",
+        "economic_pressure",
+        "oil_exports",
+        "naval_blockade"
+      ],
       "verification": "official_claim",
       "importance": 4,
       "theme": "energy",
@@ -9956,7 +10159,14 @@
           "url": "https://www.aol.com/articles/blockade-succeeds-where-sanctions-failed-125038000.html"
         }
       ],
-      "search_aliases": ["energy crisis", "gasoline reserves", "petrol shortages", "Iran oil exports", "foreign currency", "secondary sanctions"],
+      "search_aliases": [
+        "energy crisis",
+        "gasoline reserves",
+        "petrol shortages",
+        "Iran oil exports",
+        "foreign currency",
+        "secondary sanctions"
+      ],
       "reviewed_at": "2026-09-03",
       "research_note": "A dated reporting milestone using two different Reuters reports, not two independent news organizations. The anonymous officials' assessments and fuel-reserve estimate remain attributed. No prediction that sanctions will force an agreement is adopted."
     },
@@ -9970,9 +10180,27 @@
         "AP reported from Kuhestak after visiting the Mallahi family compound, describing roughly 150 women gathered for a wedding celebration, a direct hit through the roof of one room, and local accounts that most of the wounded were children. The AP account said a fifth person, one of the wounded women, had died in hospital.",
         "The Washington Post, citing a person familiar with the operation and visual verification, reported that six Navy-dropped bombs targeted a communications complex and that one appeared to go astray, striking the home about 440 feet from the tower. CENTCOM said it was looking into reports of civilian casualties and said the U.S. military does not target civilians."
       ],
-      "theatres": ["Iran", "Kuhestak", "Sirik", "Hormozgan", "Strait of Hormuz"],
-      "actors": ["United States", "U.S. Central Command", "Iran", "Associated Press", "Washington Post", "Iranian Red Crescent Society"],
-      "category": ["civilian_casualties", "airstrike", "investigation", "children"],
+      "theatres": [
+        "Iran",
+        "Kuhestak",
+        "Sirik",
+        "Hormozgan",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "United States",
+        "U.S. Central Command",
+        "Iran",
+        "Associated Press",
+        "Washington Post",
+        "Iranian Red Crescent Society"
+      ],
+      "category": [
+        "civilian_casualties",
+        "airstrike",
+        "investigation",
+        "children"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "military",
@@ -9995,7 +10223,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Kuhestak investigation", "JSOW", "wedding strike follow-up", "missed bomb", "communications tower"],
+      "search_aliases": [
+        "Kuhestak investigation",
+        "JSOW",
+        "wedding strike follow-up",
+        "missed bomb",
+        "communications tower"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The AP visit and Washington Post analysis were both read. The event preserves attribution and investigation limits; it does not assert a final legal finding or intentional targeting."
     },
@@ -10009,9 +10243,24 @@
         "Associated Press reporting carried through the Washington Post quoted Iran's Supreme National Security Council head saying Tehran intended to announce a zone aimed at vessels it believed were trying to transit Hormuz under U.S. arrangements.",
         "Iranian state media also claimed a U.S. uncrewed vessel had been hit in the strait; CENTCOM spokesperson Capt. Tim Hawkins denied the claim. The denial does not remove the significance of Iran's planned exclusion-zone messaging."
       ],
-      "theatres": ["Iran", "United States", "Strait of Hormuz", "Persian Gulf"],
-      "actors": ["Iran", "U.S. Central Command", "United States", "Iranian Supreme National Security Council"],
-      "category": ["maritime", "official_claim", "naval_blockade", "restricted_zone"],
+      "theatres": [
+        "Iran",
+        "United States",
+        "Strait of Hormuz",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "Iran",
+        "U.S. Central Command",
+        "United States",
+        "Iranian Supreme National Security Council"
+      ],
+      "category": [
+        "maritime",
+        "official_claim",
+        "naval_blockade",
+        "restricted_zone"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "energy",
@@ -10030,7 +10279,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["exclusion zone", "restricted zone", "uncrewed vessel", "sea drone denial", "Hormuz zone"],
+      "search_aliases": [
+        "exclusion zone",
+        "restricted zone",
+        "uncrewed vessel",
+        "sea drone denial",
+        "Hormuz zone"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "No final coordinates, legal notice or enforcement record was found in the cited report. The sea-drone damage claim remains disputed and is not treated as verified."
     },
@@ -10044,9 +10299,27 @@
         "AP reported Brent settling at $101.21 while U.S. crude closed near $96.05. The article linked the jump to attacks on ships and oil facilities, the constrained Strait of Hormuz, and fresh threats against alternative Red Sea routes.",
         "The same report noted U.S. gasoline averaging $4.22 a gallon and diesel at a record $5.94, illustrating how the maritime conflict was reaching consumer costs beyond the Gulf."
       ],
-      "theatres": ["Global energy markets", "United States", "Iran", "Strait of Hormuz", "Saudi Arabia", "Red Sea"],
-      "actors": ["United States", "Iran", "Houthis", "Saudi Arabia", "Associated Press"],
-      "category": ["energy", "oil_prices", "economic_pressure", "maritime"],
+      "theatres": [
+        "Global energy markets",
+        "United States",
+        "Iran",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Red Sea"
+      ],
+      "actors": [
+        "United States",
+        "Iran",
+        "Houthis",
+        "Saudi Arabia",
+        "Associated Press"
+      ],
+      "category": [
+        "energy",
+        "oil_prices",
+        "economic_pressure",
+        "maritime"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -10065,7 +10338,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Brent 100", "oil above $100", "energy crisis", "gas prices", "diesel"],
+      "search_aliases": [
+        "Brent 100",
+        "oil above $100",
+        "energy crisis",
+        "gas prices",
+        "diesel"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "Market prices are dated to the report's Wednesday settlement and updated publication time. This entry avoids duplicating individual attacks that are recorded elsewhere."
     },
@@ -10081,9 +10360,29 @@
         "AP reported from Aden and Cairo that Houthi and Yemeni officials confirmed the takeover of Mokha, about 80 kilometers from the Bab el-Mandeb Strait. The report described Mokha as the Houthis' biggest territorial gain since the 2022 truce.",
         "Follow-up AP reporting carried by public radio described the capture of a strategic island at the southern entrance to the Red Sea and Saudi strikes around the port. The combined advance threatened shipping through a route that normally carries roughly 12% of world goods."
       ],
-      "theatres": ["Yemen", "Mokha", "Mayun Island", "Bab el-Mandeb", "Red Sea", "Saudi Arabia"],
-      "actors": ["Houthis", "Yemen government", "Saudi Arabia", "Iran", "United States", "United Nations"],
-      "category": ["military", "maritime", "shipping_attack", "proxy_conflict", "energy"],
+      "theatres": [
+        "Yemen",
+        "Mokha",
+        "Mayun Island",
+        "Bab el-Mandeb",
+        "Red Sea",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "Houthis",
+        "Yemen government",
+        "Saudi Arabia",
+        "Iran",
+        "United States",
+        "United Nations"
+      ],
+      "category": [
+        "military",
+        "maritime",
+        "shipping_attack",
+        "proxy_conflict",
+        "energy"
+      ],
       "verification": "confirmed",
       "importance": 5,
       "theme": "energy",
@@ -10106,7 +10405,14 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Mokha", "Mocha", "Mayun", "Perim", "Bab el-Mandeb", "Houthi port"],
+      "search_aliases": [
+        "Mokha",
+        "Mocha",
+        "Mayun",
+        "Perim",
+        "Bab el-Mandeb",
+        "Houthi port"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The Mokha record rests on AP reporting citing both Houthi and Yemeni-government-side confirmation. The exact operational boundary of control around Mayun and the port remained developing."
     },
@@ -10120,9 +10426,27 @@
         "AP reported that Saudi Arabia blamed drones launched from Iraq and said it would not retaliate immediately. The East-West pipeline had become vital to Saudi exports because Hormuz traffic remained disrupted by the Iran war.",
         "The same regional update reported that a large oil spill believed to be from a tanker struck by the U.S. military had doubled in size between Wednesday and Thursday, adding an environmental dimension to the maritime campaign."
       ],
-      "theatres": ["Saudi Arabia", "Iraq", "Red Sea", "Strait of Hormuz", "Gulf of Oman"],
-      "actors": ["Saudi Arabia", "Iraq", "Iran-backed militias", "United States", "Greenpeace Germany"],
-      "category": ["energy", "drone_attack", "pipeline", "proxy_conflict", "environment"],
+      "theatres": [
+        "Saudi Arabia",
+        "Iraq",
+        "Red Sea",
+        "Strait of Hormuz",
+        "Gulf of Oman"
+      ],
+      "actors": [
+        "Saudi Arabia",
+        "Iraq",
+        "Iran-backed militias",
+        "United States",
+        "Greenpeace Germany"
+      ],
+      "category": [
+        "energy",
+        "drone_attack",
+        "pipeline",
+        "proxy_conflict",
+        "environment"
+      ],
       "verification": "official_claim",
       "importance": 5,
       "theme": "energy",
@@ -10145,7 +10469,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["East-West pipeline", "Saudi pipeline attack", "Iraq drones", "Yanbu", "Petroline"],
+      "search_aliases": [
+        "East-West pipeline",
+        "Saudi pipeline attack",
+        "Iraq drones",
+        "Yanbu",
+        "Petroline"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The launch-origin finding is attributed to Iraqi/Saudi accounts in AP reporting. The FT source was used for the reported market and shutdown context, not as independent verification of every operational detail."
     },
@@ -10159,9 +10489,26 @@
         "Financial Times reporting described U.S. air-defense coverage being concentrated into time slots and said tankers were encouraged to transit during designated periods. The report linked the adjustment to Iranian nighttime attacks and the cost of continuous coverage.",
         "The change fits AP reporting from the same period that U.S.-facilitated exports had increased but depended on a major military presence in and around the strait."
       ],
-      "theatres": ["Strait of Hormuz", "United States", "Oman", "Iran", "Persian Gulf"],
-      "actors": ["United States", "U.S. Central Command", "Iran", "commercial tanker operators"],
-      "category": ["maritime", "energy", "air_defense", "shipping", "military"],
+      "theatres": [
+        "Strait of Hormuz",
+        "United States",
+        "Oman",
+        "Iran",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "United States",
+        "U.S. Central Command",
+        "Iran",
+        "commercial tanker operators"
+      ],
+      "category": [
+        "maritime",
+        "energy",
+        "air_defense",
+        "shipping",
+        "military"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -10184,7 +10531,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["air defense windows", "tanker time slots", "Hormuz escort", "scheduled transit"],
+      "search_aliases": [
+        "air defense windows",
+        "tanker time slots",
+        "Hormuz escort",
+        "scheduled transit"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The FT article is a paywalled source surfaced in search results; AP analysis corroborates the wider military-resource pressure but not each FT operational detail."
     },
@@ -10198,9 +10550,27 @@
         "AP reported that the Qeshm governor blamed a 'terrorist enemy' for the attack and that there was no immediate U.S. comment. Trump declined to say whether the United States had struck the vessel.",
         "The same report said Oman postponed a meeting meant to discuss joint management of shipping through Hormuz. Saudi Arabia had submitted amendments to the Iran-Oman agreement, citing concerns about long-term implications for Gulf Cooperation Council countries."
       ],
-      "theatres": ["Iran", "Qeshm Island", "Strait of Hormuz", "Oman", "Saudi Arabia", "Gulf Cooperation Council"],
-      "actors": ["Iran", "United States", "Oman", "Saudi Arabia", "Gulf Cooperation Council"],
-      "category": ["maritime", "diplomacy", "shipping_attack", "energy"],
+      "theatres": [
+        "Iran",
+        "Qeshm Island",
+        "Strait of Hormuz",
+        "Oman",
+        "Saudi Arabia",
+        "Gulf Cooperation Council"
+      ],
+      "actors": [
+        "Iran",
+        "United States",
+        "Oman",
+        "Saudi Arabia",
+        "Gulf Cooperation Council"
+      ],
+      "category": [
+        "maritime",
+        "diplomacy",
+        "shipping_attack",
+        "energy"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "diplomacy",
@@ -10219,7 +10589,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Qeshm cargo ship", "Hormuz talks postponed", "Oman meeting", "Iran-Oman agreement"],
+      "search_aliases": [
+        "Qeshm cargo ship",
+        "Hormuz talks postponed",
+        "Oman meeting",
+        "Iran-Oman agreement"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The casualty and attribution details are Iranian official accounts in AP reporting. The U.S. role was not confirmed."
     },
@@ -10233,9 +10608,24 @@
         "AP reported Capt. Tim Hawkins saying the Saildrone was a small, roughly 25-foot unmanned craft used to monitor maritime traffic and that all CENTCOM surface drones remained accounted for.",
         "Hormozgan's deputy governor told IRNA that two boats were attacked Monday evening by an enemy drone. The divergent accounts are preserved because they imply different legal and operational narratives for the same incident."
       ],
-      "theatres": ["Iran", "Persian Gulf", "Strait of Hormuz", "United States"],
-      "actors": ["U.S. Central Command", "Iran", "IRGC", "IRNA"],
-      "category": ["maritime", "military", "drone", "naval"],
+      "theatres": [
+        "Iran",
+        "Persian Gulf",
+        "Strait of Hormuz",
+        "United States"
+      ],
+      "actors": [
+        "U.S. Central Command",
+        "Iran",
+        "IRGC",
+        "IRNA"
+      ],
+      "category": [
+        "maritime",
+        "military",
+        "drone",
+        "naval"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "military",
@@ -10258,7 +10648,14 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Saildrone", "sea drone", "unmanned surface vessel", "Iranian boats", "Kargan", "Larak"],
+      "search_aliases": [
+        "Saildrone",
+        "sea drone",
+        "unmanned surface vessel",
+        "Iranian boats",
+        "Kargan",
+        "Larak"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "AP and Axios accounts were checked. The Iranian account is treated as a competing attribution, not as confirmation that the boats were civilian fishing vessels."
     },
@@ -10272,9 +10669,23 @@
         "AP reported that the House had previously approved similar measures in June and July and that none had reached the president's desk. The Senate had briefly approved a related measure before reversing course after pressure from Trump.",
         "The report tied the vote to voter concern over gasoline prices and to CBO's estimate that the war had cost more than $38 billion through 1 August."
       ],
-      "theatres": ["United States", "Iran", "Congress"],
-      "actors": ["U.S. House of Representatives", "Donald Trump", "Democratic Party", "Republican Party"],
-      "category": ["legal", "diplomacy", "domestic_politics", "war_powers"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Congress"
+      ],
+      "actors": [
+        "U.S. House of Representatives",
+        "Donald Trump",
+        "Democratic Party",
+        "Republican Party"
+      ],
+      "category": [
+        "legal",
+        "diplomacy",
+        "domestic_politics",
+        "war_powers"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "diplomacy",
@@ -10293,7 +10704,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["war powers", "House vote", "220-204", "end Iran war", "Congress"],
+      "search_aliases": [
+        "war powers",
+        "House vote",
+        "220-204",
+        "end Iran war",
+        "Congress"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The event records passage in the House, not enactment into law. No assumption is made about Senate action or a presidential signature."
     },
@@ -10307,9 +10724,25 @@
         "AP reported that CBO attributed much of the cost to replacing munitions and equipment and expected the war to add roughly 0.5 percentage points to inflation into early 2027.",
         "The assessment largely aligned with Defense Secretary Pete Hegseth's prior $37.5 billion estimate but noted uncertainty because the Defense Department did not provide all requested data."
       ],
-      "theatres": ["United States", "Iran", "Strait of Hormuz", "Red Sea"],
-      "actors": ["Congressional Budget Office", "U.S. Department of Defense", "Brendan Boyle", "Pete Hegseth"],
-      "category": ["economic_pressure", "budget", "inflation", "energy", "domestic_politics"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Strait of Hormuz",
+        "Red Sea"
+      ],
+      "actors": [
+        "Congressional Budget Office",
+        "U.S. Department of Defense",
+        "Brendan Boyle",
+        "Pete Hegseth"
+      ],
+      "category": [
+        "economic_pressure",
+        "budget",
+        "inflation",
+        "energy",
+        "domestic_politics"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -10328,7 +10761,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["CBO", "$38 billion", "war cost", "inflation", "Pentagon cost"],
+      "search_aliases": [
+        "CBO",
+        "$38 billion",
+        "war cost",
+        "inflation",
+        "Pentagon cost"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The estimate is through 1 August even though the AP report is dated 16 September. This distinction is preserved in the summary."
     },
@@ -10342,9 +10781,28 @@
         "AP reported Saudi Arabia calling Mecca a red line and saying the drone was destroyed before entering the city's airspace. The Organization of Islamic Cooperation condemned the reported attempt.",
         "The same report said Saudi Arabia was seeking interceptor replenishment and possible allied air-defense teams from countries including France, Britain, Pakistan and Egypt. U.S. officials indicated they were in contact with the Saudis and Houthis but did not signal direct military entry into that front."
       ],
-      "theatres": ["Saudi Arabia", "Mecca", "Yemen", "Red Sea", "Bab el-Mandeb"],
-      "actors": ["Saudi Arabia", "Houthis", "Organization of Islamic Cooperation", "United States", "Pakistan", "Turkey"],
-      "category": ["drone_attack", "proxy_conflict", "air_defense", "diplomacy", "religious_site"],
+      "theatres": [
+        "Saudi Arabia",
+        "Mecca",
+        "Yemen",
+        "Red Sea",
+        "Bab el-Mandeb"
+      ],
+      "actors": [
+        "Saudi Arabia",
+        "Houthis",
+        "Organization of Islamic Cooperation",
+        "United States",
+        "Pakistan",
+        "Turkey"
+      ],
+      "category": [
+        "drone_attack",
+        "proxy_conflict",
+        "air_defense",
+        "diplomacy",
+        "religious_site"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "military",
@@ -10363,7 +10821,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Mecca drone", "Makkah", "Houthi denial", "red line", "Saudi interceptors"],
+      "search_aliases": [
+        "Mecca drone",
+        "Makkah",
+        "Houthi denial",
+        "red line",
+        "Saudi interceptors"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "Saudi attribution and Houthi denial are both preserved. No independent wreckage analysis or flight path verification was located."
     },
@@ -10377,9 +10841,25 @@
         "AP reported that Congress had been informally notified and that the package would include 20,000 Mk84 and 20,000 BLU-117 bombs. The deal was not yet final at the time of reporting.",
         "The article noted that the Biden administration had previously paused similar 2,000-pound bombs because of concerns over mass casualties in Gaza, while Trump had lifted that hold and approved additional Israel arms transfers after returning to office."
       ],
-      "theatres": ["United States", "Israel", "Gaza", "Iran"],
-      "actors": ["United States", "Israel", "Donald Trump", "Benjamin Netanyahu", "U.S. Congress"],
-      "category": ["military_aid", "arms_sale", "gaza", "diplomacy"],
+      "theatres": [
+        "United States",
+        "Israel",
+        "Gaza",
+        "Iran"
+      ],
+      "actors": [
+        "United States",
+        "Israel",
+        "Donald Trump",
+        "Benjamin Netanyahu",
+        "U.S. Congress"
+      ],
+      "category": [
+        "military_aid",
+        "arms_sale",
+        "gaza",
+        "diplomacy"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "military",
@@ -10398,7 +10878,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["2.8 billion Israel bombs", "Mk84", "BLU-117", "2000-pound bombs", "arms sale"],
+      "search_aliases": [
+        "2.8 billion Israel bombs",
+        "Mk84",
+        "BLU-117",
+        "2000-pound bombs",
+        "arms sale"
+      ],
       "reviewed_at": "2026-09-16",
       "research_note": "The package was planned and informally notified, not finalized. The entry records policy significance rather than delivery of weapons."
     },
@@ -10412,9 +10898,27 @@
         "Axios, AP and Al Jazeera reported that the mission attributed the Minab school strike and the Lamerd sports-complex strike to U.S. forces on a reasonable-grounds standard. The mission cited satellite imagery, verified video, weapons analysis and witness accounts; the United States did not grant access to personnel or respond to the mission's requests.",
         "The Minab strike had already been linked to U.S. weapons by previous investigations and preliminary U.S. military findings. The Lamerd attribution remained disputed by CENTCOM, which had argued the damage was consistent with an Iranian weapon; the mission rejected that explanation after weapons analysis."
       ],
-      "theatres": ["Iran", "Minab", "Lamerd", "United Nations", "United States"],
-      "actors": ["United Nations Human Rights Council", "Independent International Fact-Finding Mission on Iran", "United States", "U.S. Central Command", "Iran"],
-      "category": ["legal", "civilian_casualties", "children", "war_crimes", "investigation"],
+      "theatres": [
+        "Iran",
+        "Minab",
+        "Lamerd",
+        "United Nations",
+        "United States"
+      ],
+      "actors": [
+        "United Nations Human Rights Council",
+        "Independent International Fact-Finding Mission on Iran",
+        "United States",
+        "U.S. Central Command",
+        "Iran"
+      ],
+      "category": [
+        "legal",
+        "civilian_casualties",
+        "children",
+        "war_crimes",
+        "investigation"
+      ],
       "verification": "legal_diplomatic",
       "importance": 5,
       "theme": "diplomacy",
@@ -10452,7 +10956,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["UN war crimes", "Minab", "Lamerd", "Shajareh Tayyebeh", "fact-finding mission"],
+      "search_aliases": [
+        "UN war crimes",
+        "Minab",
+        "Lamerd",
+        "Shajareh Tayyebeh",
+        "fact-finding mission"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The record uses the mission's reasonable-grounds standard and preserves the U.S. rejection and CENTCOM's dispute over Lamerd. It is not represented as an ICC conviction or final court judgment."
     },
@@ -10466,9 +10976,24 @@
         "AP reported the Iranian state-broadcaster account citing the IRGC and noted that the Guard warned vessels attempting passage without authorisation could face destruction. The AP account also noted a separate UKMTO warning of a tanker hit by an unknown projectile while transiting out of the strait.",
         "PortNews and IranWire reported that the Trend was a Togo-flagged product tanker and that the Iranian statement did not specify the weapon, precise location, cargo, crew status or damage level. UKMTO's public warning did not name the vessel."
       ],
-      "theatres": ["Iran", "Strait of Hormuz", "Oman", "Khasab"],
-      "actors": ["Iran", "IRGC Navy", "United Kingdom Maritime Trade Operations", "Trend"],
-      "category": ["maritime", "shipping_attack", "oil_tankers", "official_claim"],
+      "theatres": [
+        "Iran",
+        "Strait of Hormuz",
+        "Oman",
+        "Khasab"
+      ],
+      "actors": [
+        "Iran",
+        "IRGC Navy",
+        "United Kingdom Maritime Trade Operations",
+        "Trend"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "oil_tankers",
+        "official_claim"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "military",
@@ -10499,7 +11024,13 @@
           "confidence": "strong_inference"
         }
       ],
-      "search_aliases": ["Trend tanker", "Togo flagged tanker", "Khasab", "UKMTO 137-26", "IRGC Navy"],
+      "search_aliases": [
+        "Trend tanker",
+        "Togo flagged tanker",
+        "Khasab",
+        "UKMTO 137-26",
+        "IRGC Navy"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The Iranian claim and UKMTO incident are recorded together but not forced into a single confirmed attribution. Independent confirmation of the named vessel, damage and weapon was not located."
     },
@@ -10513,9 +11044,26 @@
         "Reuters' syndication said European term-contract deliveries would not proceed next month according to Bloomberg's sources, and that Saudi Arabia had earlier informed European customers that some cargoes would be cancelled after drone attacks damaged three pumping stations and disrupted Yanbu loadings.",
         "The same report said Poland's Orlen was seeking replacement supplies, including North Sea grades. Reuters also noted that Aramco did not immediately respond and that Reuters could not verify Bloomberg's report, so the entry keeps the reporting status explicit."
       ],
-      "theatres": ["Saudi Arabia", "Europe", "Yanbu", "Strait of Hormuz", "Red Sea"],
-      "actors": ["Saudi Aramco", "European refiners", "Bloomberg", "Reuters", "Orlen"],
-      "category": ["energy", "oil_exports", "pipeline", "economic_pressure"],
+      "theatres": [
+        "Saudi Arabia",
+        "Europe",
+        "Yanbu",
+        "Strait of Hormuz",
+        "Red Sea"
+      ],
+      "actors": [
+        "Saudi Aramco",
+        "European refiners",
+        "Bloomberg",
+        "Reuters",
+        "Orlen"
+      ],
+      "category": [
+        "energy",
+        "oil_exports",
+        "pipeline",
+        "economic_pressure"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "energy",
@@ -10542,7 +11090,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Aramco no crude Europe", "European refiners", "October crude", "Orlen", "Yanbu disruption"],
+      "search_aliases": [
+        "Aramco no crude Europe",
+        "European refiners",
+        "October crude",
+        "Orlen",
+        "Yanbu disruption"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The central no-October-crude claim is Bloomberg-sourced and Reuters explicitly could not verify it. The surrounding cancellation, pipeline and replacement-crude context is separately reported."
     },
@@ -10556,9 +11110,27 @@
         "Reuters reported three sources saying the pipeline had restarted and Yanbu exports could resume that day. Two sources said the line was pumping at a low rate, while another said Aramco wanted to return to 4 million barrels per day against a 7 million barrel-per-day capacity.",
         "A security source said reaching 40% capacity would take days and full restart six to eight weeks. The same report said three pumping stations had been damaged and noted that oil prices fell after the restart news and Iran's seven-day Hormuz offer."
       ],
-      "theatres": ["Saudi Arabia", "Yanbu", "Red Sea", "Strait of Hormuz", "Europe", "China"],
-      "actors": ["Saudi Arabia", "Saudi Aramco", "Reuters", "European refiners", "China-bound cargoes"],
-      "category": ["energy", "pipeline", "oil_exports", "market_impact"],
+      "theatres": [
+        "Saudi Arabia",
+        "Yanbu",
+        "Red Sea",
+        "Strait of Hormuz",
+        "Europe",
+        "China"
+      ],
+      "actors": [
+        "Saudi Arabia",
+        "Saudi Aramco",
+        "Reuters",
+        "European refiners",
+        "China-bound cargoes"
+      ],
+      "category": [
+        "energy",
+        "pipeline",
+        "oil_exports",
+        "market_impact"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -10585,7 +11157,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["East-West pipeline restart", "Yanbu exports resume", "40 percent capacity", "six to eight weeks"],
+      "search_aliases": [
+        "East-West pipeline restart",
+        "Yanbu exports resume",
+        "40 percent capacity",
+        "six to eight weeks"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The event records a partial restart reported by sources, not confirmed full-capacity restoration. Source estimates differ on timing and rates."
     },
@@ -10601,9 +11178,28 @@
         "AP reported that Foreign Minister Abbas Araghchi detailed the proposal outside the U.N. Security Council. The offer linked reopening Hormuz to U.S. steps on the blockade, oil sanctions and a wider ceasefire.",
         "On 26 September, AP reported Trump rejecting the plan outside the White House. He said Iran wanted a deal because it was losing, but that the proposed deal was not acceptable. Regional reporting from The National and Gulf outlets had already described the offer as part of Pezeshkian's UN General Assembly diplomatic push."
       ],
-      "theatres": ["United States", "Iran", "United Nations", "Strait of Hormuz", "Lebanon"],
-      "actors": ["Iran", "Abbas Araghchi", "Masoud Pezeshkian", "Donald Trump", "United States", "Qatari mediators"],
-      "category": ["diplomacy", "ceasefire", "maritime", "sanctions", "nuclear"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "United Nations",
+        "Strait of Hormuz",
+        "Lebanon"
+      ],
+      "actors": [
+        "Iran",
+        "Abbas Araghchi",
+        "Masoud Pezeshkian",
+        "Donald Trump",
+        "United States",
+        "Qatari mediators"
+      ],
+      "category": [
+        "diplomacy",
+        "ceasefire",
+        "maritime",
+        "sanctions",
+        "nuclear"
+      ],
       "verification": "legal_diplomatic",
       "importance": 5,
       "theme": "diplomacy",
@@ -10641,7 +11237,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["seven-day Hormuz plan", "Araghchi proposal", "Trump rejects Iran proposal", "UNGA Hormuz offer"],
+      "search_aliases": [
+        "seven-day Hormuz plan",
+        "Araghchi proposal",
+        "Trump rejects Iran proposal",
+        "UNGA Hormuz offer"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The proposal is recorded as an offer with conditions, not a ceasefire or an actual reopening. Rejection date is distinct from offer date."
     },
@@ -10657,9 +11258,25 @@
         "CBS, citing a British maritime agency, reported that a crude oil tanker and two other vessels were struck by unknown projectiles on Tuesday. The crew was reported safe in at least the previously reported case, and attribution was not publicly established.",
         "gCaptain and Seatrade Maritime reported that UKMTO issued warnings 144-26, 145-26 and 146-26 on 30 September for incidents received on 29 September. Seatrade said UKMTO had also published a late report for a 28 September strike and identified the earlier vessel through IMO records as the Kuwaiti-operated VLCC Al Funtas."
       ],
-      "theatres": ["Strait of Hormuz", "Oman", "Kuwait", "United Arab Emirates", "Saudi Arabia"],
-      "actors": ["United Kingdom Maritime Trade Operations", "commercial tanker operators", "Kuwait Oil Tanker Company", "Iran"],
-      "category": ["maritime", "shipping_attack", "oil_tankers", "energy"],
+      "theatres": [
+        "Strait of Hormuz",
+        "Oman",
+        "Kuwait",
+        "United Arab Emirates",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "United Kingdom Maritime Trade Operations",
+        "commercial tanker operators",
+        "Kuwait Oil Tanker Company",
+        "Iran"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "oil_tankers",
+        "energy"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "energy",
@@ -10693,7 +11310,14 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["UKMTO 144-26", "UKMTO 145-26", "UKMTO 146-26", "Al Funtas", "Mersin Prosperity", "Sinbad"],
+      "search_aliases": [
+        "UKMTO 144-26",
+        "UKMTO 145-26",
+        "UKMTO 146-26",
+        "Al Funtas",
+        "Mersin Prosperity",
+        "Sinbad"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "Attribution, exact vessel identities for all three 29 September incidents and damage levels remain incomplete. The event relies on UKMTO and maritime-industry reporting rather than assigning blame."
     },
@@ -10707,9 +11331,27 @@
         "AP reported that the withdrawal ended a 12-year mission against ISIS and followed a pullout agreement reached two years earlier. It also noted that Iran-backed militias had attacked U.S. troops during the war and coordinated with Houthis against Saudi Arabia.",
         "CBS and AP reported mixed reactions: celebration among Iran-backed groups, concern among some Iraqis and Kurds, and Trump portraying the exit as the end of an expensive mission."
       ],
-      "theatres": ["Iraq", "United States", "Iran", "Kurdistan Region", "Saudi Arabia"],
-      "actors": ["United States", "Iraq", "Donald Trump", "Iran-backed Iraqi militias", "Kataib Hezbollah", "Houthis"],
-      "category": ["military", "withdrawal", "proxy_conflict", "domestic_politics"],
+      "theatres": [
+        "Iraq",
+        "United States",
+        "Iran",
+        "Kurdistan Region",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "United States",
+        "Iraq",
+        "Donald Trump",
+        "Iran-backed Iraqi militias",
+        "Kataib Hezbollah",
+        "Houthis"
+      ],
+      "category": [
+        "military",
+        "withdrawal",
+        "proxy_conflict",
+        "domestic_politics"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "military",
@@ -10736,7 +11378,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["U.S. withdrawal Iraq", "Operation Inherent Resolve Iraq ends", "Kataib Hezbollah celebrates", "September 30 Iraq pullout"],
+      "search_aliases": [
+        "U.S. withdrawal Iraq",
+        "Operation Inherent Resolve Iraq ends",
+        "Kataib Hezbollah celebrates",
+        "September 30 Iraq pullout"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The withdrawal was long planned, so this entry does not imply it was caused solely by the Iran war. The timing and militia reactions are the conflict-relevant elements."
     },
@@ -10750,9 +11397,28 @@
         "AP reporting in the 1 October roundup said the USS Theodore Roosevelt carrier strike group and USS Makin Island amphibious readiness group were heading to the region. If joined with vessels already present, the U.S. could have an unusually high naval presence of more than 20,000 sailors and Marines and hundreds of aircraft.",
         "CBS reported Trump's later remarks that Iran was ready to fold and that the war could be ended after the election, while also noting his TIME interview warning that military action could resume if no satisfactory agreement emerged."
       ],
-      "theatres": ["United States", "Iran", "Persian Gulf", "Strait of Hormuz", "Middle East"],
-      "actors": ["United States", "Donald Trump", "U.S. Navy", "USS Theodore Roosevelt", "USS Makin Island", "Iran"],
-      "category": ["military", "naval", "official_claim", "escalation", "diplomacy"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Persian Gulf",
+        "Strait of Hormuz",
+        "Middle East"
+      ],
+      "actors": [
+        "United States",
+        "Donald Trump",
+        "U.S. Navy",
+        "USS Theodore Roosevelt",
+        "USS Makin Island",
+        "Iran"
+      ],
+      "category": [
+        "military",
+        "naval",
+        "official_claim",
+        "escalation",
+        "diplomacy"
+      ],
       "verification": "official_claim",
       "importance": 5,
       "theme": "signals",
@@ -10779,7 +11445,13 @@
           "confidence": "strong_inference"
         }
       ],
-      "search_aliases": ["three carriers", "Makin Island", "Theodore Roosevelt", "post-midterm strikes", "ready to fold"],
+      "search_aliases": [
+        "three carriers",
+        "Makin Island",
+        "Theodore Roosevelt",
+        "post-midterm strikes",
+        "ready to fold"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The deployment details rely on anonymous U.S. officials speaking to AP/Al Jazeera; the strike timing is Trump's public political signal, not a formal operation order."
     },
@@ -10793,9 +11465,27 @@
         "On 28 September, RAC said diesel had reached the highest level in UK history at 199.18p per litre, above the 199.09p record from June 2022. ITV and MoneyWeek reported the same RAC figure and warned about pass-through into goods and services moved by diesel vehicles.",
         "On 2 October, RAC said diesel had risen to 200.01p per litre, making a 55-litre family-car fill-up about £110 and nearly £32 more than at the start of the U.S.-Iran war. RAC also cited the lack of a deal to reopen Hormuz and possible U.S. diesel-export restrictions as further risks."
       ],
-      "theatres": ["United Kingdom", "Strait of Hormuz", "Saudi Arabia", "Europe"],
-      "actors": ["RAC", "RAC Foundation", "UK motorists", "UK logistics sector", "United States", "Iran"],
-      "category": ["energy", "diesel", "inflation", "economic_pressure", "oil_prices"],
+      "theatres": [
+        "United Kingdom",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Europe"
+      ],
+      "actors": [
+        "RAC",
+        "RAC Foundation",
+        "UK motorists",
+        "UK logistics sector",
+        "United States",
+        "Iran"
+      ],
+      "category": [
+        "energy",
+        "diesel",
+        "inflation",
+        "economic_pressure",
+        "oil_prices"
+      ],
       "verification": "confirmed",
       "importance": 5,
       "theme": "energy",
@@ -10837,7 +11527,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["UK diesel £2", "RAC diesel 200.01p", "diesel all-time high", "Fuel Finder", "pump prices"],
+      "search_aliases": [
+        "UK diesel £2",
+        "RAC diesel 200.01p",
+        "diesel all-time high",
+        "Fuel Finder",
+        "pump prices"
+      ],
       "reviewed_at": "2026-10-02",
       "research_note": "The event uses RAC and RAC Foundation data as the primary price record and supporting news outlets for context. It records UK pump prices, not wholesale diesel prices globally."
     },
@@ -10851,9 +11547,25 @@
         "Reuters reported that Yemeni government forces, supported by Saudi-led coalition air power, took positions including an airstrip in Dhubab district and advanced along the coast toward Mocha. Government sources described the operation as reversing Houthi gains made in September, while another source said fighting continued near the strait.",
         "AP likewise reported the recapture of Dhubab, Bab and Hadeid, alongside Houthi claims of missile and drone attacks on Saudi airports, an oil refinery and military sites. Those Houthi operational claims were not independently verified in the report."
       ],
-      "theatres": ["Yemen", "Bab el-Mandeb", "Red Sea", "Saudi Arabia"],
-      "actors": ["Yemen's internationally recognised government", "Saudi-led coalition", "Houthis", "Saudi Arabia"],
-      "category": ["military", "Yemen", "shipping", "Bab el-Mandeb", "escalation"],
+      "theatres": [
+        "Yemen",
+        "Bab el-Mandeb",
+        "Red Sea",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "Yemen's internationally recognised government",
+        "Saudi-led coalition",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "category": [
+        "military",
+        "Yemen",
+        "shipping",
+        "Bab el-Mandeb",
+        "escalation"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "military",
@@ -10886,7 +11598,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Dhubab", "Mocha", "Bab el-Mandeb counteroffensive", "Yemen coastal advance", "Saudi-backed forces"],
+      "search_aliases": [
+        "Dhubab",
+        "Mocha",
+        "Bab el-Mandeb counteroffensive",
+        "Yemen coastal advance",
+        "Saudi-backed forces"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The existence of the advance and recaptured positions was reported by Reuters and AP. The government's broader claim of effective control over the strait remained qualified by continuing fighting."
     },
@@ -10900,9 +11618,26 @@
         "Kpler said crude flows through the strait had fallen to at least 10.1 million barrels a day, about 74% of their pre-war level. Reuters reported that ten vessels transited on 7 October, still markedly below the more than 20 vessels recorded on the preceding Sunday and Monday.",
         "The same reporting said exports from the Gulf of Oman coast and Red Sea rose to 6.7 million barrels a day, more than twice their pre-war level. That substitution kept aggregate Middle East crude exports near pre-war levels but did not remove the risk to individual ships or cargoes."
       ],
-      "theatres": ["Strait of Hormuz", "Persian Gulf", "Gulf of Oman", "Red Sea"],
-      "actors": ["Kpler", "commercial shipping", "Gulf oil exporters", "Iran", "United States"],
-      "category": ["shipping", "energy", "oil_exports", "maritime_security", "economic_pressure"],
+      "theatres": [
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "Gulf of Oman",
+        "Red Sea"
+      ],
+      "actors": [
+        "Kpler",
+        "commercial shipping",
+        "Gulf oil exporters",
+        "Iran",
+        "United States"
+      ],
+      "category": [
+        "shipping",
+        "energy",
+        "oil_exports",
+        "maritime_security",
+        "economic_pressure"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -10936,7 +11671,12 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Kpler Hormuz transits", "seven commodity vessels", "October tanker attacks", "crude crossing 10.1 million bpd"],
+      "search_aliases": [
+        "Kpler Hormuz transits",
+        "seven commodity vessels",
+        "October tanker attacks",
+        "crude crossing 10.1 million bpd"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The vessel and flow figures are Kpler estimates reported by Reuters; they are snapshots of traffic and should not be read as a measure of every form of shipping or of a total regional export shutdown."
     },
@@ -10950,9 +11690,24 @@
         "Saudi authorities attributed the strike to the Houthis. Reuters reported the 12-dead, more-than-300-injured initial toll and said the attack followed a wider Houthi campaign against Saudi airports and energy infrastructure. A Reuters report the next day gave a death toll of 13; this entry preserves the initial official figure and records the later discrepancy.",
         "AP reported that a missile hit a passenger terminal and that President Trump was evaluating whether the United States should join Saudi strikes against the Houthis. The report described this as another strike on the airport rather than a stand-alone incident."
       ],
-      "theatres": ["Saudi Arabia", "Riyadh", "Yemen"],
-      "actors": ["Houthis", "Saudi Arabia", "King Khalid International Airport", "United States"],
-      "category": ["missile_attack", "civilian_harm", "aviation", "Yemen", "Saudi Arabia"],
+      "theatres": [
+        "Saudi Arabia",
+        "Riyadh",
+        "Yemen"
+      ],
+      "actors": [
+        "Houthis",
+        "Saudi Arabia",
+        "King Khalid International Airport",
+        "United States"
+      ],
+      "category": [
+        "missile_attack",
+        "civilian_harm",
+        "aviation",
+        "Yemen",
+        "Saudi Arabia"
+      ],
       "verification": "confirmed",
       "importance": 5,
       "theme": "military",
@@ -10987,7 +11742,12 @@
           "status": "Reported by Reuters and AP; casualty totals changed in follow-up reporting."
         }
       ],
-      "search_aliases": ["King Khalid airport attack", "Riyadh airport October 10", "Houthi Saudi airport strike", "Riyadh airport casualties"],
+      "search_aliases": [
+        "King Khalid airport attack",
+        "Riyadh airport October 10",
+        "Houthi Saudi airport strike",
+        "Riyadh airport casualties"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The reported death toll differs between contemporaneous reports (initially 12, later 13). The event does not claim a final independently audited casualty total."
     },
@@ -11001,9 +11761,25 @@
         "Reuters reported loud booms near the complex and cited a Saudi Energy Ministry statement that described the fire as limited. Sources with knowledge of the matter told Reuters that the building was on fire, while the immediate mechanism of damage was not clear.",
         "The Houthis later said they had struck the headquarters. AP's wider report placed the incident amid repeated attacks and interception alerts over Saudi Arabia, but the Saudi statement did not publicly establish the precise weapon or causal chain."
       ],
-      "theatres": ["Saudi Arabia", "Dhahran", "Yemen", "Persian Gulf"],
-      "actors": ["Saudi Aramco", "Saudi Arabia", "Houthis", "Saudi Energy Ministry"],
-      "category": ["energy_infrastructure", "missile_attack", "Yemen", "Saudi Arabia", "oil"],
+      "theatres": [
+        "Saudi Arabia",
+        "Dhahran",
+        "Yemen",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "Saudi Aramco",
+        "Saudi Arabia",
+        "Houthis",
+        "Saudi Energy Ministry"
+      ],
+      "category": [
+        "energy_infrastructure",
+        "missile_attack",
+        "Yemen",
+        "Saudi Arabia",
+        "oil"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "energy",
@@ -11042,7 +11818,12 @@
           "status": "A Houthi claim; the Saudi Energy Ministry confirmed a limited fire but did not publicly establish the mechanism of damage."
         }
       ],
-      "search_aliases": ["Aramco HQ fire", "Dhahran headquarters attack", "Saudi Energy Ministry limited fire", "Houthi Aramco October 13"],
+      "search_aliases": [
+        "Aramco HQ fire",
+        "Dhahran headquarters attack",
+        "Saudi Energy Ministry limited fire",
+        "Houthi Aramco October 13"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "No contemporaneous source reviewed established a production outage, direct-hit mechanism or independently verified perpetrator."
     },
@@ -11056,9 +11837,25 @@
         "Reuters cited maritime officials and International Maritime Organization casualty data. It said GFS Pride and Cape Dao sank after separate attacks over roughly 24 hours and that cargo and container vessels, not only tankers, had been hit or immobilised during the October escalation.",
         "AP reported that Singaporean shipping authorities said two Singapore-registered cargo vessels had been hit by unknown projectiles; one sank and the crew were evacuated, while the other reached safety. Iran separately said a cargo ship had hit a mine. The available reporting did not establish that the Iranian account and each reported vessel incident were the same event."
       ],
-      "theatres": ["Strait of Hormuz", "Gulf of Oman", "Oman", "Iran"],
-      "actors": ["commercial shipping", "International Maritime Organization", "Singapore Maritime and Port Authority", "Iran"],
-      "category": ["shipping", "maritime_security", "commercial_vessels", "energy", "civilian_risk"],
+      "theatres": [
+        "Strait of Hormuz",
+        "Gulf of Oman",
+        "Oman",
+        "Iran"
+      ],
+      "actors": [
+        "commercial shipping",
+        "International Maritime Organization",
+        "Singapore Maritime and Port Authority",
+        "Iran"
+      ],
+      "category": [
+        "shipping",
+        "maritime_security",
+        "commercial_vessels",
+        "energy",
+        "civilian_risk"
+      ],
       "verification": "attribution_disputed",
       "importance": 5,
       "theme": "energy",
@@ -11097,7 +11894,13 @@
           "status": "Official Iranian account; AP said it was unclear whether that ship was the same vessel identified in other reports."
         }
       ],
-      "search_aliases": ["GFS Pride", "Cape Dao", "two ships sink Hormuz", "Singapore cargo vessels", "projectile attacks October 14"],
+      "search_aliases": [
+        "GFS Pride",
+        "Cape Dao",
+        "two ships sink Hormuz",
+        "Singapore cargo vessels",
+        "projectile attacks October 14"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The sinkings were reported by multiple maritime sources, but the perpetrator and the mapping between individual ship reports and Iran's mine claim remained unresolved."
     },
@@ -11111,9 +11914,29 @@
         "AP reported that the delegations met Rezaei, secretary of Iran's Supreme National Security Council, and that a joint statement committed the four states to continued talks. The report did not describe agreed terms for reopening Hormuz or ending the war.",
         "The diplomatic engagement took place as the Yemen front widened and concern grew that U.S.-Iran fighting could resume after the U.S. midterm elections. It should therefore be read as a confidence-building and coordination attempt, not proof of a negotiated breakthrough."
       ],
-      "theatres": ["Iran", "Saudi Arabia", "Pakistan", "Turkey", "Strait of Hormuz"],
-      "actors": ["Mohsen Rezaei", "Khalid bin Salman", "Asim Munir", "Ibrahim Kalin", "Iran", "Saudi Arabia", "Pakistan", "Turkey"],
-      "category": ["diplomacy", "regional_security", "negotiations", "Hormuz"],
+      "theatres": [
+        "Iran",
+        "Saudi Arabia",
+        "Pakistan",
+        "Turkey",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "Mohsen Rezaei",
+        "Khalid bin Salman",
+        "Asim Munir",
+        "Ibrahim Kalin",
+        "Iran",
+        "Saudi Arabia",
+        "Pakistan",
+        "Turkey"
+      ],
+      "category": [
+        "diplomacy",
+        "regional_security",
+        "negotiations",
+        "Hormuz"
+      ],
       "verification": "legal_diplomatic",
       "importance": 4,
       "theme": "diplomacy",
@@ -11132,7 +11955,13 @@
           "credit": "BBC News"
         }
       ],
-      "search_aliases": ["Tehran regional talks", "Khalid bin Salman Iran", "Asim Munir Tehran", "Ibrahim Kalin Tehran", "Mohsen Rezaei October 26"],
+      "search_aliases": [
+        "Tehran regional talks",
+        "Khalid bin Salman Iran",
+        "Asim Munir Tehran",
+        "Ibrahim Kalin Tehran",
+        "Mohsen Rezaei October 26"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The public statement confirmed continued dialogue but did not disclose negotiating terms, a timetable or an agreement on Hormuz."
     },
@@ -11146,9 +11975,24 @@
         "AP reported Shamsan's description of a city receiving only a fraction of the water it needed, with cooking gas blocked and hospitals running short of oxygen. It also reported that the World Food Program could not reach more than 600,000 aid-dependent people in Taiz.",
         "The claimed death toll in the Saudi airstrike came from the Houthi-run Health Ministry; the Saudi-led coalition had not commented when AP published. Human Rights Watch described the blockade as potentially amounting to starvation as a method of warfare, while the Houthi leader said reports of a siege were fabricated."
       ],
-      "theatres": ["Yemen", "Taiz"],
-      "actors": ["Houthis", "Saudi-led coalition", "Taiz governorate", "World Food Program", "Human Rights Watch"],
-      "category": ["humanitarian", "civilian_harm", "siege", "Yemen", "food_security"],
+      "theatres": [
+        "Yemen",
+        "Taiz"
+      ],
+      "actors": [
+        "Houthis",
+        "Saudi-led coalition",
+        "Taiz governorate",
+        "World Food Program",
+        "Human Rights Watch"
+      ],
+      "category": [
+        "humanitarian",
+        "civilian_harm",
+        "siege",
+        "Yemen",
+        "food_security"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "context",
@@ -11182,7 +12026,12 @@
           "status": "Supported by local-government and humanitarian accounts; denied by Houthi leader Abdul Malik al-Houthi."
         }
       ],
-      "search_aliases": ["Taiz famine", "Taiz siege", "Yemen humanitarian crisis October 2026", "Human Rights Watch Taiz starvation"],
+      "search_aliases": [
+        "Taiz famine",
+        "Taiz siege",
+        "Yemen humanitarian crisis October 2026",
+        "Human Rights Watch Taiz starvation"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "This record distinguishes the reported humanitarian situation from contested responsibility for individual civilian deaths."
     },
@@ -11196,9 +12045,26 @@
         "Reuters reported that a small boat attached two limpet mines to the hull of Louise 1, temporarily disabling it. The report described this as the first successful use of such explosives in the waterway since the war began, based on maritime-security sources; it did not publicly establish responsibility.",
         "AP reported that Iran's Revolutionary Guard said four oil tankers, including one carrying more than two million barrels of oil, had hit mines while using routes Iran described as unauthorised. AP also recorded the UKMTO report of a separate vessel struck by an unknown projectile south of Lavan Island and an Omani evacuation of 25 crew from a tanker on fire."
       ],
-      "theatres": ["Strait of Hormuz", "Lavan Island", "Oman", "Iran"],
-      "actors": ["UK Maritime Trade Operations", "Iranian Revolutionary Guard Corps", "Louise 1", "commercial shipping", "Oman"],
-      "category": ["shipping", "tanker_attack", "mines", "maritime_security", "energy"],
+      "theatres": [
+        "Strait of Hormuz",
+        "Lavan Island",
+        "Oman",
+        "Iran"
+      ],
+      "actors": [
+        "UK Maritime Trade Operations",
+        "Iranian Revolutionary Guard Corps",
+        "Louise 1",
+        "commercial shipping",
+        "Oman"
+      ],
+      "category": [
+        "shipping",
+        "tanker_attack",
+        "mines",
+        "maritime_security",
+        "energy"
+      ],
       "verification": "attribution_disputed",
       "importance": 4,
       "theme": "energy",
@@ -11246,7 +12112,13 @@
           "status": "UKMTO incident report; no public attribution to a party or weapon system."
         }
       ],
-      "search_aliases": ["Louise 1", "Lavan Island projectile", "Hormuz limpet mines", "four tankers mines", "UKMTO October 30"],
+      "search_aliases": [
+        "Louise 1",
+        "Lavan Island projectile",
+        "Hormuz limpet mines",
+        "four tankers mines",
+        "UKMTO October 30"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "Multiple vessel incidents were reported in a short period. This entry intentionally keeps the verified UKMTO report, source-based limpet-mine report and Iranian tanker claims distinct."
     },
@@ -11260,9 +12132,28 @@
         "AP reported that the strikes took place on Monday, 2 November, before the U.S. midterm elections. A U.S. official speaking anonymously described them as defensive measures against Iranian surface-to-air missile activity; Iranian state television reported explosions on Qeshm Island. CENTCOM had not issued a contemporaneous public announcement in the reporting reviewed.",
         "Reuters reported on 3 November that Qatari mediators were trying to narrow remaining gaps between Tehran and Washington. Iranian officials said Hormuz would not reopen unless the United States addressed Iran's conditions, while Qatar said both sides were reviewing mediator proposals."
       ],
-      "theatres": ["Iran", "Qeshm Island", "Strait of Hormuz", "Qatar", "United States"],
-      "actors": ["United States", "Iran", "U.S. military", "Qatari mediators", "Donald Trump", "Mohsen Rezaei"],
-      "category": ["military", "air_strikes", "Hormuz", "diplomacy", "escalation"],
+      "theatres": [
+        "Iran",
+        "Qeshm Island",
+        "Strait of Hormuz",
+        "Qatar",
+        "United States"
+      ],
+      "actors": [
+        "United States",
+        "Iran",
+        "U.S. military",
+        "Qatari mediators",
+        "Donald Trump",
+        "Mohsen Rezaei"
+      ],
+      "category": [
+        "military",
+        "air_strikes",
+        "Hormuz",
+        "diplomacy",
+        "escalation"
+      ],
       "verification": "confirmed",
       "importance": 5,
       "theme": "military",
@@ -11301,7 +12192,13 @@
           "status": "Position stated by Iranian officials during Qatar-mediated talks, not an agreed settlement term."
         }
       ],
-      "search_aliases": ["Qeshm defensive strikes", "US strikes Qeshm Island", "November 2 Hormuz strikes", "Qatar mediation Iran US", "surface-to-air missiles Qeshm"],
+      "search_aliases": [
+        "Qeshm defensive strikes",
+        "US strikes Qeshm Island",
+        "November 2 Hormuz strikes",
+        "Qatar mediation Iran US",
+        "surface-to-air missiles Qeshm"
+      ],
       "reviewed_at": "2026-11-03",
       "research_note": "The strike account relies on officials speaking anonymously and Iranian reports of explosions, but was corroborated by AP and Reuters. No casualty or damage figure is recorded because none was independently established in the sources reviewed."
     },
@@ -11316,14 +12213,38 @@
         "By 5 November, President Isaac Herzog was consulting parties about a candidate to form a government. Reuters reported that Netanyahu's longstanding ally United Torah Judaism declined to endorse a candidate and that an Arab-led party endorsed Eisenkot. Coalition formation remained unresolved, leaving Netanyahu in charge as caretaker."
       ],
       "key_facts": [
-        { "label": "Election", "value": "27 October 2026; completed count reported 30 October" },
-        { "label": "Seats", "value": "Netanyahu bloc 53; Eisenkot bloc 48; Arab-led parties 19" },
-        { "label": "Majority", "value": "61 of 120 Knesset seats" },
-        { "label": "Status on 5 November", "value": "Netanyahu remains caretaker prime minister; no new coalition agreed" }
+        {
+          "label": "Election",
+          "value": "27 October 2026; completed count reported 30 October"
+        },
+        {
+          "label": "Seats",
+          "value": "Netanyahu bloc 53; Eisenkot bloc 48; Arab-led parties 19"
+        },
+        {
+          "label": "Majority",
+          "value": "61 of 120 Knesset seats"
+        },
+        {
+          "label": "Status on 5 November",
+          "value": "Netanyahu remains caretaker prime minister; no new coalition agreed"
+        }
       ],
-      "theatres": ["Israel"],
-      "actors": ["Benjamin Netanyahu", "Likud", "Gadi Eisenkot", "Isaac Herzog", "Israeli Central Elections Committee"],
-      "category": ["elections", "leadership", "domestic_politics"],
+      "theatres": [
+        "Israel"
+      ],
+      "actors": [
+        "Benjamin Netanyahu",
+        "Likud",
+        "Gadi Eisenkot",
+        "Isaac Herzog",
+        "Israeli Central Elections Committee"
+      ],
+      "category": [
+        "elections",
+        "leadership",
+        "domestic_politics"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "context",
@@ -11353,7 +12274,16 @@
           "source_url": "https://www.youtube.com/watch?v=-8-YOtPFgI4"
         }
       ],
-      "search_aliases": ["Netanyahu election defeat", "Netanyahu loses majority", "Israel election 2026", "Israeli election", "Knesset 53 seats", "Eisenkot", "Eizenkot", "caretaker government"],
+      "search_aliases": [
+        "Netanyahu election defeat",
+        "Netanyahu loses majority",
+        "Israel election 2026",
+        "Israeli election",
+        "Knesset 53 seats",
+        "Eisenkot",
+        "Eizenkot",
+        "caretaker government"
+      ],
       "reviewed_at": "2026-11-05",
       "research_note": "The timeline date is polling day. The completed count and coalition status are checked against AP, The Times of Israel and Reuters through 5 November. No successor or change of government is claimed."
     },
@@ -11369,9 +12299,24 @@
         "On 4 November, Trump acknowledged the war's electoral cost in interviews and remarks to reporters, while defending it as necessary to prevent Iran from obtaining a nuclear weapon. Reuters quoted him saying, 'I would have done nothing different.' That is his stated justification and assessment of the campaign, rather than independent confirmation of its results.",
         "Vice President JD Vance attributed the defeat more directly to the war in a public social-media post. AP's 5 November follow-up described continuing uncertainty over whether Trump would negotiate, maintain the blockade or resume wider strikes. His public defence of the war did not resolve which course he would take next."
       ],
-      "theatres": ["United States", "Iran"],
-      "actors": ["Donald Trump", "JD Vance", "Republican Party", "Democratic Party", "U.S. Congress"],
-      "category": ["elections", "domestic_politics", "political_pressure", "Iran_war", "official_statement"],
+      "theatres": [
+        "United States",
+        "Iran"
+      ],
+      "actors": [
+        "Donald Trump",
+        "JD Vance",
+        "Republican Party",
+        "Democratic Party",
+        "U.S. Congress"
+      ],
+      "category": [
+        "elections",
+        "domestic_politics",
+        "political_pressure",
+        "Iran_war",
+        "official_statement"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "context",
@@ -11415,7 +12360,16 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Trump loses midterms", "Trump midterm defeat", "Republicans lose Congress", "Democrats win House and Senate", "US midterm elections 2026", "Vance blames Iran war", "Iran war worth it", "post-midterm Iran remarks"],
+      "search_aliases": [
+        "Trump loses midterms",
+        "Trump midterm defeat",
+        "Republicans lose Congress",
+        "Democrats win House and Senate",
+        "US midterm elections 2026",
+        "Vance blames Iran war",
+        "Iran war worth it",
+        "post-midterm Iran remarks"
+      ],
       "reviewed_at": "2026-11-05",
       "research_note": "This single point groups the 3 November election with Trump's and Vance's 4 November reactions. Control of both chambers and Trump's remarks are corroborated by Reuters and AP. The war's exact share of responsibility for the result is not independently quantifiable. No distinct new Trump Iran-policy announcement on 5 November was established in the reporting reviewed."
     },
@@ -11429,9 +12383,22 @@
         "Herzog presented the appointment on 8 November at the President's Residence. Eisenkot, leader of Yashar, initially had 28 days to form a government, with a possible 14-day extension. He called for a national emergency government and appealed to parties outside his existing opposition bloc.",
         "AP reported the president's choice on 7 November; the formal ceremony followed the next day. The distinction matters: a recommendation or mandate is a constitutional opportunity to negotiate, rather than proof that a new parliamentary majority has agreed to take office."
       ],
-      "theatres": ["Israel"],
-      "actors": ["Isaac Herzog", "Gadi Eisenkot", "Yashar", "Benjamin Netanyahu", "Knesset"],
-      "category": ["elections", "leadership", "domestic_politics", "government_formation"],
+      "theatres": [
+        "Israel"
+      ],
+      "actors": [
+        "Isaac Herzog",
+        "Gadi Eisenkot",
+        "Yashar",
+        "Benjamin Netanyahu",
+        "Knesset"
+      ],
+      "category": [
+        "elections",
+        "leadership",
+        "domestic_politics",
+        "government_formation"
+      ],
       "verification": "legal_diplomatic",
       "importance": 4,
       "theme": "context",
@@ -11469,7 +12436,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Eisenkot mandate", "Eizenkot government", "Herzog 67 recommendations", "Israel coalition talks", "Netanyahu caretaker"],
+      "search_aliases": [
+        "Eisenkot mandate",
+        "Eizenkot government",
+        "Herzog 67 recommendations",
+        "Israel coalition talks",
+        "Netanyahu caretaker"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "Uses the formal appointment date, 8 November, rather than the preceding announcement. This entry records the mandate, not the installation of a successor government."
     },
@@ -11484,9 +12457,28 @@
         "The pause followed a further limited U.S. strike on 6 November, which Trump described as targeting an Iranian air-defence installation; Iranian media reported explosions around Suza on Qeshm Island. AP identified those as the first U.S. strikes after the midterm vote.",
         "Iran continued to demand concessions before nuclear negotiations, while U.S. officials disputed its terms. The distinction between deferring a large offensive and reaching an agreement is central to interpreting this stage of the war."
       ],
-      "theatres": ["United States", "Iran", "Qatar", "Strait of Hormuz", "Persian Gulf"],
-      "actors": ["Donald Trump", "Sheikh Mohammed bin Abdulrahman Al Thani", "Qatar", "United States", "Iran", "Gulf states"],
-      "category": ["diplomacy", "official_statement", "naval_blockade", "military", "negotiations"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Qatar",
+        "Strait of Hormuz",
+        "Persian Gulf"
+      ],
+      "actors": [
+        "Donald Trump",
+        "Sheikh Mohammed bin Abdulrahman Al Thani",
+        "Qatar",
+        "United States",
+        "Iran",
+        "Gulf states"
+      ],
+      "category": [
+        "diplomacy",
+        "official_statement",
+        "naval_blockade",
+        "military",
+        "negotiations"
+      ],
       "verification": "official_claim",
       "importance": 4,
       "theme": "signals",
@@ -11516,7 +12508,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Trump holds off strikes", "Qatar prime minister White House November 9", "blockade continues", "Suza Qeshm November 6", "post-midterm Iran policy"],
+      "search_aliases": [
+        "Trump holds off strikes",
+        "Qatar prime minister White House November 9",
+        "blockade continues",
+        "Suza Qeshm November 6",
+        "post-midterm Iran policy"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "The classification concerns Trump's announced policy, not a guarantee that attacks would cease. Related limited strikes and diplomatic follow-ups are consolidated to avoid a separate point for each statement."
     },
@@ -11532,13 +12530,39 @@
         "The report also warned that attacks on shipping could undermine the recovery. Its projected quarterly surplus should therefore be read as a forecast subject to maritime risk, rather than a declaration that the energy crisis had ended."
       ],
       "key_facts": [
-        { "label": "Q4 balance", "value": "IEA forecast: supply about 1.7 million barrels/day above demand" },
-        { "label": "European diesel benchmark", "value": "Close to $180/barrel; 77% above pre-war levels in the report" },
-        { "label": "Measure", "value": "Wholesale benchmarks and forecasts, not UK retail pump prices" }
+        {
+          "label": "Q4 balance",
+          "value": "IEA forecast: supply about 1.7 million barrels/day above demand"
+        },
+        {
+          "label": "European diesel benchmark",
+          "value": "Close to $180/barrel; 77% above pre-war levels in the report"
+        },
+        {
+          "label": "Measure",
+          "value": "Wholesale benchmarks and forecasts, not UK retail pump prices"
+        }
       ],
-      "theatres": ["Strait of Hormuz", "Persian Gulf", "Europe", "United States", "Middle East"],
-      "actors": ["International Energy Agency", "Gulf oil exporters", "refineries", "commercial shipping"],
-      "category": ["energy", "oil_supply", "diesel", "economic_pressure", "market_outlook"],
+      "theatres": [
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "Europe",
+        "United States",
+        "Middle East"
+      ],
+      "actors": [
+        "International Energy Agency",
+        "Gulf oil exporters",
+        "refineries",
+        "commercial shipping"
+      ],
+      "category": [
+        "energy",
+        "oil_supply",
+        "diesel",
+        "economic_pressure",
+        "market_outlook"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "energy",
@@ -11571,7 +12595,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["IEA November oil report", "crude surplus diesel shortage", "diesel 77 percent", "oil supply recovery", "fuel crisis easing"],
+      "search_aliases": [
+        "IEA November oil report",
+        "crude surplus diesel shortage",
+        "diesel 77 percent",
+        "oil supply recovery",
+        "fuel crisis easing"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "Dated to report publication. The quarterly balance is an IEA forecast; the diesel figures are wholesale price benchmarks and do not establish a particular UK pump price."
     },
@@ -11587,9 +12617,28 @@
         "The Joint Maritime Information Center's 19 November advisory corroborated the withdrawal date and reported that Houthis occupied abandoned coastal positions. AP separately reported government reinforcements around Tur al-Baha, an important approach to Aden, on 17 November.",
         "AP reported the coalition's announcement of a major air attack across Houthi-held territory on 18 November. Houthi authorities said at least 17 people were killed, including at a factory in Hodeida; that casualty account was not independently established in the sources reviewed."
       ],
-      "theatres": ["Yemen", "Bab el-Mandeb", "Red Sea", "Aden", "Taiz", "Saudi Arabia"],
-      "actors": ["Southern Armed Forces", "Yemen's internationally recognised government", "Saudi-led coalition", "Houthis", "Joint Maritime Information Center"],
-      "category": ["military", "territorial_control", "shipping", "Yemen", "air_strikes"],
+      "theatres": [
+        "Yemen",
+        "Bab el-Mandeb",
+        "Red Sea",
+        "Aden",
+        "Taiz",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "Southern Armed Forces",
+        "Yemen's internationally recognised government",
+        "Saudi-led coalition",
+        "Houthis",
+        "Joint Maritime Information Center"
+      ],
+      "category": [
+        "military",
+        "territorial_control",
+        "shipping",
+        "Yemen",
+        "air_strikes"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "military",
@@ -11632,7 +12681,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Dhubab withdrawal", "Bab al Mandab retreat", "Aden defence", "Tur al-Baha", "Saudi Yemen air campaign November 18"],
+      "search_aliases": [
+        "Dhubab withdrawal",
+        "Bab al Mandab retreat",
+        "Aden defence",
+        "Tur al-Baha",
+        "Saudi Yemen air campaign November 18"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "Groups the documented withdrawal and immediate military follow-up into one phase. Territorial control and the unverified Houthi casualty account are distinguished from the coalition's account of its targets."
     },
@@ -11646,9 +12701,27 @@
         "AP reported that the ECO's joint communique supported the mediation effort and an Iranian initiative to end the war. Pakistan's Foreign Minister Ishaq Dar said diplomatic efforts would continue and that Pakistan was awaiting a U.S. response to proposals based on the June interim agreement.",
         "Araghchi described regional support for a two-day Hormuz plan, AFP reported. The U.S. and Iran still had to agree on its terms and sequencing before any proposed timetable could take effect."
       ],
-      "theatres": ["Iran", "Pakistan", "Qatar", "Strait of Hormuz"],
-      "actors": ["Economic Cooperation Organization", "Abbas Araghchi", "Ishaq Dar", "Pakistan", "Qatar", "Iran", "United States"],
-      "category": ["diplomacy", "negotiations", "Hormuz", "ceasefire_proposal"],
+      "theatres": [
+        "Iran",
+        "Pakistan",
+        "Qatar",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "Economic Cooperation Organization",
+        "Abbas Araghchi",
+        "Ishaq Dar",
+        "Pakistan",
+        "Qatar",
+        "Iran",
+        "United States"
+      ],
+      "category": [
+        "diplomacy",
+        "negotiations",
+        "Hormuz",
+        "ceasefire_proposal"
+      ],
       "verification": "legal_diplomatic",
       "importance": 4,
       "theme": "diplomacy",
@@ -11686,7 +12759,13 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["ECO Islamabad", "two-day Hormuz plan", "48 hour Iran plan", "Araghchi Pakistan November 16", "regional mediation"],
+      "search_aliases": [
+        "ECO Islamabad",
+        "two-day Hormuz plan",
+        "48 hour Iran plan",
+        "Araghchi Pakistan November 16",
+        "regional mediation"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "AP documents the communique's general support; Araghchi's description of the specific plan remains attributed to him. No agreement by Washington or actual reopening is asserted."
     },
@@ -11701,9 +12780,23 @@
         "Reuters reported tanks advancing along the Salah al-Din road on 18 November, with families leaving tents and shelters. The military said its operation targeted a tunnel west of the Yellow Line and that civilians had been warned to avoid the area. Hamas disputed the justification and described the displacement as an escalation.",
         "AFP reported the following day that the Israeli military said the operation was complete. COGAT said movement could resume near Bureij and Nuseirat and that the Salah al-Din route had reopened. That announcement described the end of this particular raid, not the end of all hostilities in Gaza."
       ],
-      "theatres": ["Gaza", "Israel"],
-      "actors": ["Israeli military", "COGAT", "Hamas", "Palestinian civilians"],
-      "category": ["military", "Gaza", "ground_operation", "ceasefire", "displacement"],
+      "theatres": [
+        "Gaza",
+        "Israel"
+      ],
+      "actors": [
+        "Israeli military",
+        "COGAT",
+        "Hamas",
+        "Palestinian civilians"
+      ],
+      "category": [
+        "military",
+        "Gaza",
+        "ground_operation",
+        "ceasefire",
+        "displacement"
+      ],
       "verification": "confirmed",
       "importance": 4,
       "theme": "military",
@@ -11733,7 +12826,13 @@
           "status": "Opposing party accounts. The incursion and displacement were independently reported; neither justification nor the legal assessment is adopted as an established conclusion."
         }
       ],
-      "search_aliases": ["Yellow Line incursion", "Bureij Nuseirat ground raid", "Salah al-Din road", "Gaza November 18", "Israel central Gaza operation"],
+      "search_aliases": [
+        "Yellow Line incursion",
+        "Bureij Nuseirat ground raid",
+        "Salah al-Din road",
+        "Gaza November 18",
+        "Israel central Gaza operation"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "Combines the operation and next-day completion announcement. Casualties from separate attacks elsewhere in Gaza are not added to a total for this raid."
     },
@@ -11748,9 +12847,22 @@
         "Axios separately reported a decision deferred until the new year. These statements document Trump's public intentions; they do not establish that a military decision could not change or that U.S. and Iranian negotiators had agreed to suspend operations."
       ],
       "quote": "We’re going to have a new year coming up, and we’ll see what happens after January 1.",
-      "theatres": ["United States", "Iran", "Strait of Hormuz"],
-      "actors": ["Donald Trump", "United States", "Iran"],
-      "category": ["official_statement", "diplomacy", "military_timetable", "negotiations"],
+      "theatres": [
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "actors": [
+        "Donald Trump",
+        "United States",
+        "Iran"
+      ],
+      "category": [
+        "official_statement",
+        "diplomacy",
+        "military_timetable",
+        "negotiations"
+      ],
       "verification": "official_claim",
       "importance": 4,
       "theme": "signals",
@@ -11784,9 +12896,430 @@
           "confidence": "documented"
         }
       ],
-      "search_aliases": ["Trump Iran January 1", "Iran decision new year", "Trump November 19", "Iran strike timetable", "not rushing into decision"],
+      "search_aliases": [
+        "Trump Iran January 1",
+        "Iran decision new year",
+        "Trump November 19",
+        "Iran strike timetable",
+        "not rushing into decision"
+      ],
       "reviewed_at": "2026-11-20",
       "research_note": "The entry records contemporaneous statements and leaves their strategic outcome open. The photograph shows Trump departing Shenzhen that day, not a military operation."
+    },
+    {
+      "id": "2026-11-19-houthi-attack-damages-riyadh-pif-tower",
+      "date_start": "2026-11-19",
+      "title": "Houthi attack damages the tower housing Saudi Arabia's sovereign wealth fund",
+      "summary": "An attack damages several floors of Riyadh's Public Investment Fund Tower and nearby buildings. Saudi Civil Defence reports no injuries, and the Houthis say they targeted the financial district. The accounts differ on whether an incoming missile or intercepted debris caused the damage.",
+      "context": "The attack reaches the headquarters of the fund central to Saudi Arabia's economic diversification programme. It extends the Yemen front's impact beyond shipping, airports and oil installations to a prominent financial district, while fighting and displacement continue in Yemen.",
+      "details": [
+        "Reuters identified the damaged skyscraper as the PIF Tower, citing sources familiar with the incident and an official photograph. AFP separately obtained witness accounts of damage across several floors and reported that its journalists heard a powerful blast. Reuters witnessed closures and evacuations around King Abdullah Financial District; these observations establish disruption without proving the precise weapon-impact mechanism.",
+        "The Saudi-led coalition initially said it had dealt with a Houthi missile threat and that debris had fallen. Reuters also cited sources describing an incoming missile striking the building. A subsequent Civil Defence statement confirmed property damage and no reported injuries, while the Houthis claimed two attacks on the district that day. Their additional claims about other Saudi targets are not treated as independently established hits."
+      ],
+      "theatres": [
+        "Saudi Arabia",
+        "Riyadh",
+        "Yemen"
+      ],
+      "actors": [
+        "Houthis",
+        "Saudi Arabia",
+        "Public Investment Fund",
+        "Saudi-led coalition"
+      ],
+      "category": [
+        "military",
+        "missile_attack",
+        "civilian_infrastructure",
+        "Yemen"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via StreetInsider",
+          "title": "Riyadh's tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
+          "url": "https://new.streetinsider.com/Reuters/Houthi%2Bmissile%2Bthreat%2Btowards%2BRiyadh%2Bcauses%2Bdamage,%2BSaudi-led%2Bcoalition%2Bsays/27371744.html"
+        },
+        {
+          "publisher": "AFP via Gulf Times",
+          "title": "Riyadh skyscraper damaged as Saudi reports new Houthi attacks",
+          "url": "https://www.gulf-times.com/article/738587/region/riyadh-skyscraper-damaged-as-saudi-reports-new-houthi-attacks/amp"
+        },
+        {
+          "publisher": "AFP via The Times of Israel",
+          "title": "Saudi Arabia confirms Houthi attack damaged Riyadh's tallest building; no casualties",
+          "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-confirms-houthi-attack-damaged-riyadhs-tallest-building-no-casualties/"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Reuters and AFP obtained separate accounts. Their syndications count as two reporting organisations, not three. Damage is corroborated; direct impact versus intercepted debris remains unresolved."
+    },
+    {
+      "id": "2026-11-23-us-sanctions-iran-shadow-banking",
+      "date_start": "2026-11-23",
+      "title": "U.S. sanctions Iranian shadow-banking networks and publishes a $14.7 billion financial assessment",
+      "summary": "Treasury sanctions more than two dozen Iranian exchange houses, front companies and personnel as part of Operation Economic Outcast. A parallel FinCEN report identifies about $14.7 billion in financial activity potentially connected to Iranian shadow banking between January 2025 and August 2026.",
+      "context": "The measures target the financial intermediaries sustaining Iranian foreign trade while the naval blockade constrains oil exports. They extend pressure through companies abroad, making access to foreign currency and payment channels central to the economic confrontation.",
+      "details": [
+        "Reuters and AFP separately reported the new designations. Treasury described a system of exchange houses and bank-affiliated intermediaries moving money for Iranian clients through foreign front companies, including businesses in the United Arab Emirates, Turkey and Hong Kong. Those descriptions record the U.S. government's designation rationale; they are not independent judicial findings against each named person or company.",
+        "FinCEN's accompanying study draws on information supplied by regulated U.S. financial institutions. Its approximately $14.7 billion figure concerns potentially linked activity over a twenty-month review period, rather than funds newly seized or a proven total of unlawful transactions. The agency said falling transaction volumes could indicate partial disruption, while reporting that the networks retained international connections. That qualified assessment does not establish that sanctions had already stopped Iranian trade or compelled a diplomatic concession."
+      ],
+      "theatres": [
+        "United States",
+        "Iran",
+        "United Arab Emirates",
+        "Turkey",
+        "Hong Kong"
+      ],
+      "actors": [
+        "U.S. Treasury",
+        "OFAC",
+        "FinCEN",
+        "Iran",
+        "Scott Bessent"
+      ],
+      "category": [
+        "sanctions",
+        "economic_pressure",
+        "energy"
+      ],
+      "verification": "legal_diplomatic",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "US imposes sanctions on dozens linked to Iran's shadow banking networks",
+          "url": "https://www.investing.com/news/stock-market-news/us-imposes-sanctions-on-dozens-linked-to-irans-shadow-banking-networks-5046278"
+        },
+        {
+          "publisher": "AFP via Ahram Online",
+          "title": "US sanctions alleged Iran 'shadow-banking' networks",
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=583223"
+        },
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0699"
+        },
+        {
+          "publisher": "FinCEN",
+          "title": "Iranian Shadow Banking: Update on Trends in Bank Secrecy Act Data",
+          "url": "https://www.fincen.gov/sites/default/files/100/FTA-Iran-Shadow-Banking.pdf"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "The action is dated 23 November; AFP's report appeared on 24 November. Designation allegations and FinCEN's suspicious-activity analysis remain attributed to Treasury."
+    },
+    {
+      "id": "2026-11-28-pakistan-sends-troops-saudi-arabia",
+      "date_start": "2026-11-28",
+      "title": "Pakistan sends troops to Saudi Arabia after trilateral defence talks",
+      "summary": "Pakistan sends an undisclosed contingent of soldiers to Saudi Arabia, with the departure announced by its military on 29 November. The deployment follows Islamabad talks with Saudi Arabia and Turkey as Houthi attacks put pressure on the kingdom's defences.",
+      "context": "The troop movement gives practical effect to defence cooperation during the expanding Saudi-Houthi confrontation. Pakistan's stated remit remains within Saudi territory; a deployment there does not establish Pakistani participation in offensive operations inside Yemen.",
+      "details": [
+        "Reuters dated the troop departure and send-off ceremony to Saturday, 28 November. Arab News independently reported the military statement and the ceremony attended by Defence Minister Khawaja Asif and Saudi representatives. Pakistan said the soldiers would carry out agreed responsibilities inside Saudi Arabia under existing defence arrangements. Neither report supplied a verified contingent size, stationing location, mission duration or detailed operational assignment.",
+        "The movement followed the Makkah alliance's strategic political and defence discussions in Islamabad on 27 November. The three countries had pledged collective support, but the new announcement did not mean all members had entered the Yemen war. Arab News reported that Pakistan had committed to defending Saudi territory while ruling out attacks on the Houthis inside Yemen. Earlier Pakistani deployments also mean this should not be described as the first Pakistani military presence in the kingdom."
+      ],
+      "theatres": [
+        "Pakistan",
+        "Saudi Arabia",
+        "Yemen",
+        "Turkey"
+      ],
+      "actors": [
+        "Pakistan Armed Forces",
+        "Saudi Arabia",
+        "Turkey",
+        "Khawaja Asif",
+        "Houthis"
+      ],
+      "category": [
+        "military",
+        "regional_security",
+        "diplomacy",
+        "Yemen"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via Gulf Times",
+          "title": "Pakistan deploys troops in Saudi Arabia, army says",
+          "url": "https://www.gulf-times.com/article/739204/international/pakistan/pakistan-deploys-troops-in-saudi-arabia-army-says/amp"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Pakistan deploys troops to Saudi Arabia amid heightened regional security concerns",
+          "url": "https://www.arabnews.pk/pakistan/pakistan-deploys-troops-saudi-arabia-amid-heightened-regional-security-concerns-3008403"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Dated to departure on 28 November, not the 29 November announcement. Both independent reports rely on the Pakistani military for the deployment's declared scope; no independent arrival or operational inventory was examined."
+    },
+    {
+      "id": "2026-12-01-un-lebanon-war-crimes-assessment",
+      "date_start": "2026-12-01",
+      "title": "UN assessment finds grounds for Israeli and Hezbollah war crimes, and possible Israeli crimes against humanity",
+      "summary": "The UN human rights office publishes findings of reasonable grounds to believe Israel committed war crimes in Lebanon and that some conduct may amount to crimes against humanity. It also finds Hezbollah attacks on civilian areas in northern Israel amounted to war crimes. Israel rejects the report.",
+      "context": "Publication is an accountability milestone concerning earlier fighting, not a new attack on 1 December. The assessment examines the March-June conflict and subsequent conduct; its findings and recommendations are not criminal convictions or a judgment by an international court.",
+      "details": [
+        "The assessment describes Israeli attacks on identifiable rescuers, medical workers and journalists, large-scale forced displacement and destruction of civilian property. Reuters reported that investigators interviewed more than 350 people and used military and forensic expertise. The UN also found Hezbollah had operated from civilian areas and constructed tunnels, while concluding that those violations did not justify the systematic destruction of entire villages.",
+        "Volker Turk called for investigations, accountability and reparations. Israel's foreign ministry and its Geneva ambassador rejected the findings as biased; Israeli officials maintained that operations targeted Hezbollah and that evacuation warnings protected civilians. The report separately characterised targeted and indiscriminate Hezbollah attacks on Israeli population centres as war crimes. Its publication establishes a documented UN assessment, while responsibility of particular individuals would still require further legal proceedings."
+      ],
+      "theatres": [
+        "Lebanon",
+        "Israel",
+        "United Nations"
+      ],
+      "actors": [
+        "OHCHR",
+        "Volker Turk",
+        "Israel",
+        "Hezbollah"
+      ],
+      "category": [
+        "legal",
+        "war_crimes",
+        "civilian_casualties",
+        "investigation",
+        "displacement"
+      ],
+      "verification": "legal_diplomatic",
+      "importance": 5,
+      "theme": "diplomacy",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+          "url": "https://www.investing.com/news/world-news/israel-committed-war-crimes-of-murder-and-forcible-transfer-in-lebanon-un-investigation-says-5057738"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://apnews.com/article/d0929ea4a3ae6535abea25f3bd1d3b8c"
+        },
+        {
+          "publisher": "United Nations Geneva",
+          "title": "UN Geneva press briefing: Human Rights Report on the Conflict in Lebanon",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=YeSIK2DhPwY",
+          "caption": "Agencia EFE report on the UN Lebanon findings, published 1 December 2026; includes EFE reporting and UN-supplied material.",
+          "credit": "Agencia EFE / United Nations",
+          "platform": "YouTube"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Reuters and AP independently reported publication. The UN briefing was read directly; AP text was available through the search index when direct retrieval failed. YouTube publisher, date and description were verified; playback was not audited."
+    },
+    {
+      "id": "2026-12-01-lebanon-hezbollah-explosives-case-protests",
+      "date_start": "2026-12-01",
+      "date_end": "2026-12-04",
+      "title": "Lebanon refers a Hezbollah explosives case to court, triggering days of unrest",
+      "summary": "Lebanon's cabinet refers a case involving 13 people accused of smuggling explosives for Hezbollah to the Judicial Council. Hezbollah supporters block roads and confront security forces over four days, with nationwide demonstrations on 4 December and the group declaring a new phase of protests.",
+      "context": "The confrontation tests the Lebanese state's attempt to enforce authority over Hezbollah's military activity after the latest war. A prosecution referral is a procedural decision, not a conviction, while the protests expose the political obstacles to implementing disarmament commitments.",
+      "details": [
+        "The explosives had been seized on 5 October on a mountain road east of Beirut. Hezbollah acknowledged ownership and said they were intended for use against Israel. Reuters and Arab News separately described protests beginning as the cabinet considered and approved referral on 1 December. Roadblocks disrupted Beirut and access near the airport, with burning tyres and fireworks directed toward security forces guarding the government headquarters.",
+        "President Joseph Aoun appealed for calm and Prime Minister Nawaf Salam defended the referral. By 4 December, Reuters reported demonstrations across Beirut and southern cities, with stones and fireworks thrown and security forces responding with tear gas. Hezbollah official Wafiq Safa said the government would not be able to disarm the group. These events document an escalating internal confrontation; they do not establish that the government had fallen or that a new civil war had begun."
+      ],
+      "theatres": [
+        "Lebanon",
+        "Beirut"
+      ],
+      "actors": [
+        "Lebanese government",
+        "Hezbollah",
+        "Joseph Aoun",
+        "Nawaf Salam",
+        "Wafiq Safa",
+        "Lebanese Armed Forces"
+      ],
+      "category": [
+        "legal",
+        "domestic_unrest",
+        "disarmament",
+        "regional_security"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "context",
+      "sources": [
+        {
+          "publisher": "Reuters via Internazionale",
+          "title": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/anti-government-protesters-gather-across-lebanon-in-day-of-rage-called-by-hezbollah"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Aoun urges calm after Hezbollah protests disrupt Beirut",
+          "url": "https://www.arabnews.com/middle-east/aoun-urges-calm-after-hezbollah-protests-disrupt-beirut-3015084"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Consolidates the cabinet decision and its immediate protest phase. The end date bounds the four-day phase described here and does not claim that protests ceased permanently on 4 December."
+    },
+    {
+      "id": "2026-12-03-syrian-naval-chief-killed-saudi-arabia",
+      "date_start": "2026-12-03",
+      "title": "Syrian naval chief and three officers die in Saudi Arabia; reports dispute the official accident account",
+      "summary": "Syria confirms that naval commander Mohammed al-Saud and three other officers died during a Saudi training deployment. Officials separately tell Reuters and AP that a Houthi strike caused the deaths, while Saudi and Syrian defence authorities describe an accident during a joint exercise.",
+      "context": "The deaths make Syria's military cooperation with Saudi Arabia a direct casualty issue in the widening regional conflict. Official confirmation of the deployment does not by itself establish the cause of the incident or prove Syrian participation in combat operations inside Yemen.",
+      "details": [
+        "Syrian Defence Minister Murhaf Abu Qasra identified four officers killed, including the navy commander. Reuters obtained accounts from four Syrian officials attributing their deaths at a Saudi naval base to a Houthi attack. AP separately cited Syrian and regional officials making the same attribution. These independently reported accounts conflict with the defence ministries' public description of an error during training.",
+        "Saudi authorities announced a joint investigation, and both countries reported a military-training context. Reuters had previously reported a limited Syrian advisory and training mission after a bilateral cooperation agreement. The Houthis' broader claims about attacks on Saudi camps cannot independently identify this particular incident. The record therefore treats the deaths as established while leaving the attack-versus-accident explanation disputed pending evidence beyond anonymous accounts and official statements."
+      ],
+      "theatres": [
+        "Saudi Arabia",
+        "Syria",
+        "Yemen"
+      ],
+      "actors": [
+        "Syrian Armed Forces",
+        "Mohammed al-Saud",
+        "Murhaf Abu Qasra",
+        "Saudi Armed Forces",
+        "Houthis"
+      ],
+      "category": [
+        "military",
+        "leadership",
+        "casualties",
+        "regional_escalation"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via Internazionale",
+          "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/several-syrian-officers-killed-in-military-exercise-in-saudi-arabia-syria-says"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+          "url": "https://apnews.com/article/f7861e3c2e78eb3b8a1dabe79d6b2937"
+        },
+        {
+          "publisher": "Al-Monitor",
+          "title": "Syrian naval chief, others killed in Saudi Arabia: What to know",
+          "url": "https://www.al-monitor.com/originals/2026/12/syrian-naval-chief-others-killed-saudi-arabia-what-know"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Reuters and AP obtained separate anonymous-source accounts. AP article text was read in indexed material after direct retrieval failed. No independent weapons, site or accident-investigation findings were located."
+    },
+    {
+      "id": "2026-12-04-us-f16-lost-hormuz-pilot-rescued",
+      "date_start": "2026-12-04",
+      "title": "U.S. F-16 is lost near Hormuz; pilot rescued as friendly fire comes under investigation",
+      "summary": "A U.S. F-16 goes down near the Strait of Hormuz and its pilot is rescued after ejecting near Oman's coast. Subsequent U.S.-source reporting points to possible friendly fire. CENTCOM confirms the rescue and an investigation, without publishing a final cause.",
+      "context": "The loss demonstrates continuing military risk around the contested shipping route during an apparent lull in major combat. It is not evidence, by itself, that Iran successfully shot down an American fighter or that a renewed large-scale air campaign has begun.",
+      "details": [
+        "ABC News reported that a Corsair unmanned surface vessel helped rescue the pilot from the water. CENTCOM said the pilot was in good condition following an emergency ejection. Trump's initial comments left open both hostile action and a problem with the aircraft; neither possibility was an established explanation for the loss.",
+        "By 5 December, ABC cited multiple sources saying initial indications pointed to another U.S. fighter, with friendly fire a focus of the investigation. Reuters separately reported Iran's military asserting the same cause from its air-defence information, while the Mehr news agency withdrew an earlier claim that Iranian defences had downed the jet. The Iranian assertion and preliminary U.S.-source reporting remain distinct from an official investigative finding."
+      ],
+      "theatres": [
+        "Strait of Hormuz",
+        "Oman",
+        "United States",
+        "Iran"
+      ],
+      "actors": [
+        "U.S. Air Force",
+        "U.S. Central Command",
+        "Iran",
+        "Donald Trump"
+      ],
+      "category": [
+        "military",
+        "aircraft_loss",
+        "maritime",
+        "investigation"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Initial indications are F-16 went down due to friendly fire: Sources",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?entryId=138695596&id=138525913"
+        },
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+          "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=lNskOwGkVwc",
+          "caption": "Al Jazeera English report on the F-16 loss and pilot rescue, 4 December 2026. Its possible-shootdown account was preliminary; later reporting examined friendly fire.",
+          "credit": "Al Jazeera English",
+          "platform": "YouTube"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "The loss date is 4 December; the friendly-fire reports followed on 5 December. No final cause was established. Video metadata and description were checked, not playback. Iran's separate claim to have captured the rescue vessel is not independently established here."
+    },
+    {
+      "id": "2026-12-06-israel-kills-hamas-chief-nafiz-sobaih",
+      "date_start": "2026-12-06",
+      "title": "Israeli strike kills Hamas military chief Nafiz Sobaih in Gaza City",
+      "summary": "An Israeli strike on an apartment building kills Hamas military chief Nafiz Sobaih, also reported as Nafez Sbeih or Sabih. A Hamas official confirms his death. Palestinian medical authorities report six people killed in total, while accounts of injuries differ.",
+      "context": "The killing removes another successor in Hamas's military leadership during the October 2025 ceasefire. Israel describes continued targeting as necessary to prevent Hamas rebuilding; the strike does not establish that the group's military capacity or the ceasefire's unresolved political issues have been settled.",
+      "details": [
+        "Israel announced the killing after an overnight attack in Gaza City on 6 December. Reuters reported confirmation by Hamas official Bassem Naim and Palestinian accounts identifying two children among those killed. AP also reported six deaths and Hamas's account that additional senior commanders died. The casualty reports concern a residential building and should not be read as a verified combatant classification for everyone killed.",
+        "AP's hospital account put injuries at eight, while Reuters cited Gaza's health ministry reporting twelve. Those are different contemporaneous counts, rather than figures to add together. Netanyahu and Defence Minister Israel Katz said they ordered the operation; an Israeli military spokesperson told Reuters that measures had been taken to limit civilian harm. That assurance is Israel's account of precautions, not an independent assessment of the strike's proportionality or lawfulness."
+      ],
+      "theatres": [
+        "Gaza",
+        "Gaza City",
+        "Israel"
+      ],
+      "actors": [
+        "Israel",
+        "Hamas",
+        "Nafiz Sobaih",
+        "Bassem Naim",
+        "Benjamin Netanyahu",
+        "Israel Katz"
+      ],
+      "category": [
+        "military",
+        "airstrike",
+        "leadership_targeting",
+        "civilian_casualties",
+        "Gaza"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via The Kathmandu Post",
+          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+          "url": "https://kathmandupost.com/world/2026/12/06/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+        },
+        {
+          "publisher": "Associated Press via Houston Chronicle",
+          "title": "Israeli strike kills Hamas' military chief and 3 others in Gaza",
+          "url": "https://www.houstonchronicle.com/news/world/article/israel-says-it-targeted-top-hamas-militant-in-22567071.php"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "research_note": "Reuters article text was read through the search index after direct retrieval failed; AP was read in full via syndication. Name transliterations refer to the same person. Death and strike are corroborated; victim classifications and final injury totals remain qualified. Coverage stops during 6 December."
     }
   ]
 }
