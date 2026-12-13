@@ -4,7 +4,7 @@
   "description": "Detailed coverage from 2026-02-28 onward, with major precursor events from 2020 onward and expanded Israel/Palestine/Lebanon/Yemen context.",
   "granularity": "Major independently verifiable escalation, retaliation, diplomatic, legal, maritime, leadership, ceasefire and deadline events; not missile-by-missile.",
   "timezone": "Europe/London",
-  "updated_at": "2026-12-07T18:24:13+00:00",
+  "updated_at": "2026-12-13T18:22:31+00:00",
   "calendar_end": "2028-12-31",
   "initial_event_id": "2026-02-28-us-israel-war-begins",
   "methodology_notes": [
@@ -13320,6 +13320,311 @@
       ],
       "reviewed_at": "2026-12-06",
       "research_note": "Reuters article text was read through the search index after direct retrieval failed; AP was read in full via syndication. Name transliterations refer to the same person. Death and strike are corroborated; victim classifications and final injury totals remain qualified. Coverage stops during 6 December."
+    },
+    {
+      "id": "2026-12-07-umm-slal-lng-carrier-attack",
+      "date_start": "2026-12-07",
+      "title": "Qatari LNG carrier Umm Slal is damaged; Doha blames Iran",
+      "summary": "Nakilat confirms that its LNG carrier Umm Slal was struck by an unidentified object while transiting the Gulf on 7 December. Qatar attributes the attack to Iran the following day. The operator reports damage but no injuries to the crew.",
+      "context": "The attack exposes Qatar's recovering gas exports and its mediation role to the same maritime confrontation. Hormuz remains its essential LNG export route, so danger to a gas carrier has implications beyond the continuing attacks on oil tankers. A damaged vessel does not itself establish a new interruption of national LNG production or exports.",
+      "details": [
+        "Nakilat said the ship was hit on Monday, 7 December, and that its crew was unharmed. The National separately reported a UKMTO warning about an outbound LNG carrier struck by an unknown projectile, with an onboard fire not yet controlled in that warning. This is a contemporaneous status report, rather than evidence that the ship continued burning throughout the subsequent review period.",
+        "On 8 December, Qatar's foreign ministry condemned what it described as an Iranian attack and reserved the right to protect the country's interests and assets. Al-Monitor and Anadolu separately reported the ministry's accusation and the owner's narrower description of an unidentified object. Their reporting corroborates the incident and the diplomatic response, while responsibility remains an attributed Qatari allegation.",
+        "The incident came as Qatar was trying to restore LNG shipments through the strait. Neither the vessel's cargo quantity nor its final damage assessment was established in the material reviewed. Iran's separate claims that unnamed oil tankers struck mines should not be matched automatically to this named LNG carrier."
+      ],
+      "theatres": [
+        "Qatar",
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "Iran",
+        "Oman"
+      ],
+      "actors": [
+        "Nakilat",
+        "Qatar",
+        "Iran",
+        "United Kingdom Maritime Trade Operations"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "energy",
+        "diplomacy"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "Qatar accuses Iran of hitting LNG tanker in Gulf",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
+        },
+        {
+          "publisher": "Al-Monitor",
+          "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag",
+          "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Qatar condemns Iranian attack on its tanker as 'hostile act'",
+          "url": "https://m.aa.com.tr/en/middle-east/qatar-condemns-iranian-attack-on-its-tanker-as-hostile-act/4151585"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=YV-qj9jXdKA",
+          "caption": "Alaraby TV Arabic-language report on Qatar's condemnation of the Umm Slal attack, published 8 December 2026; this is a news report, not independently authenticated footage of the strike.",
+          "credit": "Alaraby TV",
+          "platform": "YouTube"
+        }
+      ],
+      "reviewed_at": "2026-12-13",
+      "research_note": "Named reporters at The National, Al-Monitor and Anadolu separately covered the incident, drawing on the same operator and ministry statements. Independent weapon-origin verification was not located. YouTube channel, publication date and description were checked in indexed metadata; playback was not audited. Qatar's primary X post was located through Al-Monitor's embed, but direct retrieval failed."
+    },
+    {
+      "id": "2026-12-09-iran-energy-saving-shutdowns",
+      "date_start": "2026-12-09",
+      "date_end": "2026-12-12",
+      "precision": "Two closure days, 9 and 12 December, with the regular weekend between; not four separately ordered shutdown days",
+      "title": "Iran closes public institutions twice as winter gas shortages deepen",
+      "summary": "Iran shuts government offices and public facilities on 9 December and again on 12 December, citing fuel conservation and influenza. Authorities also extend online schooling across much of the country, making the war's energy disruption visible in everyday public services.",
+      "context": "Iran's large gas reserves have not prevented recurring winter shortages. War damage, sanctions and difficulties repairing facilities compound longstanding investment and supply problems. These closures document a serious strain on civilian life, but do not by themselves establish the imminent economic collapse asserted by U.S. officials.",
+      "details": [
+        "RFE/RL reported the first nationwide closure on 9 December and quoted gas-company officials warning that consumption had to fall despite repairs to wartime damage. Schools shifted away from in-person instruction. Its reporting also described shortages of vaccines and medicines alongside the influenza outbreak, showing that the government's stated public-health rationale accompanied the energy emergency.",
+        "On 11 December, government spokesperson Fatemeh Mohajerani announced another closure for Saturday, saying a 20 percent reduction in energy consumption was needed, especially to protect supplies in northern Iran. Reuters reported plans for online classes in Tehran and most provinces until 21 December; that was the announced schedule, not a completed period of closure. The Washington Post subsequently reported Saturday's nationwide government closures taking effect.",
+        "AFP independently reported the second holiday and counted extended educational closures announced in at least 25 of Iran's 31 provinces. Iran's national gas company attributed worsening shortages to damage at four processing plants, according to Reuters. That is the company's account of the damage, while neither the gas saved by closing institutions nor the contribution of each cause was independently quantified."
+      ],
+      "theatres": [
+        "Iran",
+        "United States"
+      ],
+      "actors": [
+        "Iranian government",
+        "Fatemeh Mohajerani",
+        "National Iranian Gas Company",
+        "Iranian students"
+      ],
+      "category": [
+        "energy",
+        "economic_pressure",
+        "humanitarian",
+        "school"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "RFE/RL / Radio Farda",
+          "title": "Iran Shuts Down Offices, Schools For A Day Amid Energy Shortages",
+          "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html"
+        },
+        {
+          "publisher": "Reuters via Internazionale",
+          "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread"
+        },
+        {
+          "publisher": "AFP via CNA",
+          "title": "Iran declares fresh public holiday to save energy",
+          "url": "https://www.channelnewsasia.com/world/iran-war-public-holiday-save-energy-6710471"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "‘Holidays’ declared in Iran amount to public-sector shutdown under U.S. pressure",
+          "url": "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/"
+        }
+      ],
+      "reviewed_at": "2026-12-13",
+      "research_note": "Consolidates the first closure, second announcement and implementation into one phase. Public-sector closures and online teaching do not mean every business or essential service stopped. Different outlets gave differing sports-facility closure dates, so no exact sports-specific range is asserted."
+    },
+    {
+      "id": "2026-12-10-eisenkot-sworn-prime-minister",
+      "date_start": "2026-12-10",
+      "title": "Eisenkot becomes Israeli prime minister, replacing Netanyahu during the regional wars",
+      "summary": "Gadi Eisenkot wins a 58–50 Knesset confidence vote and is sworn in as Israel's prime minister. His fragile minority government replaces Benjamin Netanyahu's administration, changing the leadership responsible for Israel's policies toward Iran, Gaza and Lebanon.",
+      "context": "The transfer of power completes a process that began with the inconclusive 27 October election and Eisenkot's November mandate. It creates a new diplomatic decision-maker during the conflict, but the incoming leader's security positions and dependence on a divided coalition limit assumptions about an immediate change in battlefield policy.",
+      "details": [
+        "Reuters reported 58 votes in favour, 50 against and 11 abstentions in the 120-seat Knesset; The Times of Israel independently documented the vote and ministers' oaths. Ra'am supported the government, while the coalition remained below an outright parliamentary majority. Netanyahu and Likud moved into opposition rather than continuing as a caretaker administration.",
+        "Eisenkot's cabinet includes Avigdor Lieberman as defence minister and Yair Lapid as foreign minister. The new premier promised to repair relations with allies and establish an independent inquiry into the failures surrounding 7 October 2023. BBC reporting also described greater willingness to advance the Gaza peace plan and confront extremist settler violence; these are announced priorities rather than completed changes.",
+        "Netanyahu defended the outgoing government's regional military record and said he would continue supporting the mission against Iran. Reuters described Eisenkot as a security hawk prepared to fight Iran, Hezbollah or Hamas if he considered it necessary. The leadership transition therefore warrants a distinct historical entry without treating it as a new ceasefire or a settled reversal of Israel's war aims."
+      ],
+      "theatres": [
+        "Israel",
+        "Iran",
+        "Gaza",
+        "Lebanon",
+        "United States"
+      ],
+      "actors": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Knesset",
+        "Yashar",
+        "Likud",
+        "Ra'am",
+        "Avigdor Lieberman",
+        "Yair Lapid"
+      ],
+      "category": [
+        "elections",
+        "leadership",
+        "government_formation",
+        "diplomacy"
+      ],
+      "verification": "confirmed",
+      "importance": 5,
+      "theme": "context",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Israel’s Eisenkot ousts Netanyahu, takes power with fragile new government",
+          "url": "https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "title": "Dec. 10: Herzog poses with new PM Eisenkot and his cabinet for ceremonial photo after swearing-in",
+          "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Netanyahu ousted as Israel's PM as Gadi Eisenkot takes power",
+          "url": "https://www.youtube.com/watch?v=VOqfcEzednc"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=VOqfcEzednc",
+          "caption": "BBC News at Ten report on Eisenkot replacing Netanyahu, published 10 December 2026, with reporting by Lucy Williamson and Sarah Smith.",
+          "credit": "BBC News",
+          "platform": "YouTube"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-11-08-eisenkot-receives-government-mandate",
+          "type": "implementation",
+          "label": "Government-formation mandate produces a new administration",
+          "summary": "The November mandate culminated in parliamentary approval and swearing-in on 10 December.",
+          "confidence": "documented"
+        }
+      ],
+      "reviewed_at": "2026-12-13",
+      "research_note": "Uses the actual 10 December vote and oath date. Reuters and The Times of Israel were read directly; the BBC video's publisher, date and detailed description were verified through indexed metadata, without playback. Planned policies are not recorded as implemented outcomes."
+    },
+    {
+      "id": "2026-12-11-saada-prison-strike",
+      "date_start": "2026-12-11",
+      "title": "Saada prison is struck; Houthi authorities report dozens killed and blame Saudi Arabia",
+      "summary": "A detention facility in Saada is devastated on 11 December. Houthi health authorities subsequently report at least 57 deaths, while Reuters carries a Saba account of 55 killed and 27 injured. The Houthis blame Saudi airstrikes; responsibility and the final toll remain independently unresolved.",
+      "context": "The reported mass-casualty strike is one of the gravest incidents of the renewed Yemen front, where Saudi-backed government forces and the Houthis have fought since the summer. Prisoners' exposure raises distinct civilian-protection concerns, without establishing the status of every victim or a final legal finding.",
+      "details": [
+        "AP reported that the facility belonged to the Houthis' Security and Intelligence Authority in their northern stronghold. Initial reports gave 32 deaths; its 12 December update carried a Houthi health-ministry figure of at least 57. Reuters' separately reported 12 December account cited Saba's figure of 55 killed and 27 wounded. These changing accounts are snapshots of the same incident, not separate casualty totals to combine.",
+        "Reuters verified the location of Al Masirah rescue footage by comparing buildings, guard towers and trees with satellite imagery. Images from 12 December showed damage absent on 10 December. This provides independent evidence of destruction at the site, but does not independently establish who attacked it, the weapon used or the reported number of dead.",
+        "The Houthis attributed the strike to Saudi Arabia. AP said it could not independently verify their claims and had received no Saudi response; Reuters said Saudi Arabia's International Communication Center was looking into its request for comment. Rescue searches were still under way in the reporting reviewed, and no independent victim register or completed investigation was located."
+      ],
+      "theatres": [
+        "Yemen",
+        "Saada",
+        "Saudi Arabia"
+      ],
+      "actors": [
+        "Houthis",
+        "Houthi-run Health Ministry",
+        "Saudi Arabia",
+        "Anees al-Asbahi",
+        "Houthi Security and Intelligence Authority"
+      ],
+      "category": [
+        "military",
+        "airstrike",
+        "civilian_casualties",
+        "Yemen"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 5,
+      "theme": "military",
+      "sources": [
+        {
+          "publisher": "Reuters via Devdiscourse",
+          "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+          "url": "https://www.devdiscourse.com/article/international/4020447-dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says"
+        },
+        {
+          "publisher": "Associated Press via AOL",
+          "title": "Protest against Israel's new government leads to arrests, and more Mideast news",
+          "url": "https://www.aol.com/articles/death-toll-strike-houthi-run-095650000.html"
+        }
+      ],
+      "reviewed_at": "2026-12-13",
+      "research_note": "The strike occurred on Friday, 11 December; the higher casualty reports were published on 12 December. Reuters and AP reported separately but both depended on Houthi authorities for numerical casualty claims. Reuters' visual verification supports site damage, not independent confirmation of the toll or Saudi responsibility. No sufficiently verified original video or primary social media asset was added."
+    },
+    {
+      "id": "2026-12-11-iea-cuts-oil-supply-outlook",
+      "date_start": "2026-12-11",
+      "title": "IEA cuts its 2027 oil-supply forecast as attacks reverse much of the recovery",
+      "summary": "The IEA's December report estimates a 2.3 million barrel-per-day fall in world oil supply in November and cuts its 2027 supply forecast by 1.3 million barrels a day. It still projects a surplus, reduced to 2.5 million barrels a day from 3.8 million in its previous outlook.",
+      "context": "This publication revises the recovery narrative recorded in November. The setback reflects the Middle East conflict alongside attacks and disruptions elsewhere, rather than a new event confined to Hormuz. Forecast excess supply does not mean depleted inventories have been replenished or refined-fuel shortages have ended.",
+      "details": [
+        "The report published on 11 December estimates November world supply at 103.1 million barrels a day. Lower Middle East production accounted for more than half of the decline; Gulf exports fell by nearly one million barrels a day to 17.8 million, 28 percent below pre-war levels. The National independently reported these findings alongside Reuters' account of the smaller projected surplus.",
+        "The IEA put Hormuz flows broadly unchanged at 11.8 million barrels a day while bypass-route shipments fell by 880,000 to six million. That distinction matters: the regional deterioration was not solely a further reduction inside the strait. Its assessment noted that attacks had spread to the Fujairah ship-transfer area, illustrating risks to workarounds as well as direct passage.",
+        "The agency continued to forecast surplus supply in 2027, but warned that rebuilding depleted stocks would absorb much of any excess. Reuters reported that restoring crude and condensate inventories could take until 2028 even under the projected surplus. These are conditional estimates; they do not establish future production, stock levels or a date when the energy crisis will end."
+      ],
+      "theatres": [
+        "Global energy markets",
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Gulf of Oman",
+        "Russia"
+      ],
+      "actors": [
+        "International Energy Agency",
+        "Gulf oil exporters",
+        "commercial shipping"
+      ],
+      "category": [
+        "energy",
+        "oil_supply",
+        "oil_exports",
+        "market_outlook",
+        "maritime"
+      ],
+      "verification": "confirmed",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "International Energy Agency",
+          "title": "Oil Market Report - December 2026",
+          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+        },
+        {
+          "publisher": "Reuters via MarketScreener",
+          "title": "World oil market to see smaller surplus in 2027, IEA says",
+          "url": "https://uk.marketscreener.com/news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-ce7850d8df8cf225"
+        },
+        {
+          "publisher": "The National",
+          "title": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+        }
+      ],
+      "relationships": [
+        {
+          "to": "2026-11-13-iea-oil-surplus-diesel-shortage",
+          "type": "contextual_thread",
+          "label": "December report qualifies the supply recovery",
+          "summary": "The later report retains a forecast surplus but records a November supply setback and lowers the 2027 outlook.",
+          "confidence": "documented"
+        }
+      ],
+      "reviewed_at": "2026-12-13",
+      "research_note": "Dated to publication of the assessment; the estimated supply decline occurred in November. IEA public text and separate Reuters and National reports were read. Both publishers report the same IEA estimates, not two independent measurements. Unconfirmed pipeline and refinery attack claims mentioned in the wider reporting are not entered as established incidents."
     }
   ]
 }
