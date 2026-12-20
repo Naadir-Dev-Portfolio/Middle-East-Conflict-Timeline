@@ -4,7 +4,7 @@
   "description": "Detailed coverage from 2026-02-28 onward, with major precursor events from 2020 onward and expanded Israel/Palestine/Lebanon/Yemen context.",
   "granularity": "Major independently verifiable escalation, retaliation, diplomatic, legal, maritime, leadership, ceasefire and deadline events; not missile-by-missile.",
   "timezone": "Europe/London",
-  "updated_at": "2026-12-13T18:22:31+00:00",
+  "updated_at": "2026-12-20T18:22:44+00:00",
   "calendar_end": "2028-12-31",
   "initial_event_id": "2026-02-28-us-israel-war-begins",
   "methodology_notes": [
@@ -13625,6 +13625,304 @@
       ],
       "reviewed_at": "2026-12-13",
       "research_note": "Dated to publication of the assessment; the estimated supply decline occurred in November. IEA public text and separate Reuters and National reports were read. Both publishers report the same IEA estimates, not two independent measurements. Unconfirmed pipeline and refinery attack claims mentioned in the wider reporting are not entered as established incidents."
+    },
+    {
+      "id": "2026-12-16-gulf-tanker-attack-surge",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-17",
+      "title": "Tanker attacks spread across Gulf export routes in the war's most intense reported daily surge",
+      "summary": "Reuters' maritime sources report at least eight tankers hit within 24 hours, while separate maritime reporting documents attacks near Basra, Fujairah and Hormuz. Three seafarers are reported missing after an engine-room fire east of Saudi Arabia.",
+      "context": "The attacks threaten the loading areas and ship-to-ship transfers that help Gulf exporters work around the contested strait. Their geographical spread makes a successful Hormuz transit an incomplete measure of a cargo's safety; ships remain exposed before and after the crossing.",
+      "details": [
+        "Reuters reported the 24-hour tally on 17 December, attributing responsibility to Iran through maritime-security sources and saying six of the tankers carried crude. Iraqi security and port officials described two tankers hit near Basra on 16 December, a fire aboard one and evacuation of both crews. Seatrade Maritime independently assembled reports from Iraqi authorities, UKMTO and Vanguard, while cautioning that the apparent daily record remained subject to confirmation.",
+        "The JMIC advisory records a tanker struck about 96 nautical miles east of Ras Al Khafji on 16 December, with three crew unaccounted for. Seatrade, citing Vanguard, identified it as Mulberry but could not establish whether it overlapped with another reported Iraqi-cargo incident. Off Fujairah, JMIC recorded projectile debris damaging several vessels, including Ocean Loyalty. These reports should not be added into a new supposedly exact total.",
+        "Iran's Revolutionary Guards announced a new phase of maritime control and claimed tanker fires. A separate AFP analysis published on 19 December found no conventional mine collisions in roughly 200 incident reports it examined; industry specialists instead described drone and missile attacks. AFP distinguished attached limpet charges from drifting or moored naval mines. That finding challenges Iran's repeated mine narrative without proving the weapon or perpetrator in every individual incident."
+      ],
+      "theatres": [
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "Gulf of Oman",
+        "Iraq",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "actors": [
+        "Iran",
+        "IRGC Navy",
+        "UK Maritime Trade Operations",
+        "Joint Maritime Information Center",
+        "commercial tanker operators"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "oil_tankers",
+        "energy"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 5,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "Reuters via gCaptain",
+          "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+        },
+        {
+          "publisher": "Seatrade Maritime",
+          "title": "Flurry of attacks may mark record day in Middle East conflict",
+          "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+        },
+        {
+          "publisher": "Joint Maritime Information Center / UKMTO",
+          "title": "Advisory Update 123, 17 December 2026",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455"
+        },
+        {
+          "publisher": "AFP",
+          "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+          "url": "https://www.afp.com/en/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+        }
+      ],
+      "reviewed_at": "2026-12-20",
+      "research_note": "Reuters and Seatrade conducted separate reporting, with overlapping maritime sources rather than separate audits of every attack. The eight-vessel tally and attribution remain source-based; JMIC does not identify perpetrators. Missing-person status is an attributed reporting snapshot. AFP's later analysis is follow-up evidence, not another attack. The separate Lilac incident is recorded independently and must not be added to the eight as though the counting boundaries were settled."
+    },
+    {
+      "id": "2026-12-16-lilac-fire-off-djibouti",
+      "date_start": "2026-12-16",
+      "title": "Lilac burns off Djibouti with people missing; later reports reverse the initial sinking account",
+      "summary": "The Saudi-linked tanker Lilac catches fire after a reported projectile strike off Djibouti. Djibouti reports 19 rescued and seven missing. A revised maritime assessment says the vessel remains afloat, superseding initial reports that it sank.",
+      "context": "The incident exposes merchant crews near the Red Sea's southern gateway as Gulf shipping is also under attack. Its Saudi commercial connection makes it relevant to the wider regional confrontation, but neither that connection nor the location establishes Houthi responsibility.",
+      "details": [
+        "Djibouti's presidency said the Dominica-flagged tanker carried 23 sailors and three security personnel and caught fire on 16 December outside territorial waters. Reuters reported that it had unloaded its oil cargo at Djibouti before sailing toward Fujairah. The presidency's rescue and missing-person figures were an initial accounting, not confirmation that those missing had died.",
+        "AP's 18 December report explicitly corrected its earlier sinking account. The 17 December JMIC advisory, citing EUNAVFOR ASPIDES, likewise said Lilac remained afloat and on fire after an unidentified projectile strike about 33 nautical miles northeast of Djibouti. Maritime monitors reported four missing crew, while the presidency reported seven missing people; the sources did not establish whether the difference reflected the three security personnel.",
+        "gCaptain separately reported Indian naval participation in the search and assistance from Djibouti's ports authority. India's foreign ministry said two of the twelve Indians aboard were feared missing. Djibouti said the cause required investigation, and the maritime advisory did not assign responsibility. No verified final loss, completed casualty tally or conclusive attacker identification was located."
+      ],
+      "theatres": [
+        "Djibouti",
+        "Gulf of Aden",
+        "Bab el-Mandeb",
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "actors": [
+        "Lilac",
+        "Djibouti",
+        "Indian Navy",
+        "EUNAVFOR ASPIDES",
+        "UK Maritime Trade Operations"
+      ],
+      "category": [
+        "maritime",
+        "shipping_attack",
+        "civilian_casualties",
+        "oil_tankers"
+      ],
+      "verification": "attribution_disputed",
+      "importance": 4,
+      "theme": "energy",
+      "sources": [
+        {
+          "publisher": "Reuters via StreetInsider",
+          "title": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
+          "url": "https://www.streetinsider.com/Reuters/Djibouti%2Bsays%2B19%2Brescued,%2B7%2Bmissing%2Bafter%2Boil%2Btanker%2Bcatches%2Bfire/27486671.html"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+          "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-fire-fade43a9ffd568495b5039172e8136f8"
+        },
+        {
+          "publisher": "gCaptain",
+          "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+          "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/"
+        },
+        {
+          "publisher": "Joint Maritime Information Center / UKMTO",
+          "title": "Advisory Update 123, 17 December 2026",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455"
+        }
+      ],
+      "reviewed_at": "2026-12-20",
+      "research_note": "Occurrence date is 16 December; the rescue reports and correction followed on 17–18 December. Reuters and AP reported separately; gCaptain adds ports-authority and Indian accounts. Four missing crew and seven missing people are preserved as differing attributed counts. A report that the vessel sank should not be treated as its established final condition."
+    },
+    {
+      "id": "2026-12-17-20-iran-war-limits-defense-bill-deadlock",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-20",
+      "precision": "House vote late on 16 December in Washington, early 17 December in London; Senate setback on 20 December",
+      "title": "Dispute over Iran-war limits helps block the annual U.S. defence bill in both chambers",
+      "summary": "The House rejects the $1.15 trillion defence authorization bill, and a Senate attempt to advance its package fails on 20 December. Democrats demand restrictions on offensive operations against Iran; no new restriction becomes law through these votes.",
+      "context": "The war's congressional opponents are using an unusually durable annual policy bill as leverage before control of Congress changes in January. The deadlock threatens military policy provisions and pay measures, while authorization and the separate process of appropriating money remain distinct.",
+      "details": [
+        "The House Clerk records 205 votes for and 216 against H.R. 11244 at 10:38 p.m. Eastern on 16 December, equivalent to 03:38 in London on 17 December. The expedited procedure required a two-thirds majority. Four Democrats supported it and fifteen Republicans opposed it. Reuters reported Democratic objections to further Iran-war spending alongside fiscal conservatives' objections to the bill's scale.",
+        "Early on 20 December, the Senate's advancement vote fell short, 56–42, against a sixty-vote threshold, AP reported. Democratic opponents sought limits on further offensive military action in Iran. This procedural defeat followed the House setback rather than enacting an order to withdraw forces or halt existing operations.",
+        "Reuters noted that the Pentagon would not shut down merely because the authorization bill failed and that spending required separate legislation. The dispute put the long run of annual defence bills at risk, but the review cutoff precedes the end of the congressional session. Renewed negotiations, a narrower bill or action by the incoming Congress remained possible rather than completed outcomes."
+      ],
+      "theatres": [
+        "United States",
+        "Iran"
+      ],
+      "actors": [
+        "U.S. House of Representatives",
+        "U.S. Senate",
+        "Donald Trump",
+        "Democratic Party",
+        "Republican Party"
+      ],
+      "category": [
+        "legal",
+        "war_powers",
+        "domestic_politics",
+        "economic_pressure"
+      ],
+      "verification": "legal_diplomatic",
+      "importance": 4,
+      "theme": "diplomacy",
+      "sources": [
+        {
+          "publisher": "Reuters via StreetInsider",
+          "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+          "url": "https://new.streetinsider.com/Reuters/US%2BHouse%2Brejects%2Bdefense%2Bpolicy%2Bbill,%2Braising%2Bconcern%2Bit%2Bmay%2Bfail%2Bfor%2Bthe%2Bfirst%2Btime/27486189.html"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
+          "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc"
+        },
+        {
+          "publisher": "Clerk of the U.S. House of Representatives",
+          "title": "Final Vote Results for Roll Call 366",
+          "url": "https://clerk.house.gov/evs/2026/roll366"
+        }
+      ],
+      "reviewed_at": "2026-12-20",
+      "research_note": "Reuters and AP independently document the legislative impasse; their reports cover different votes within the same phase. The House's date follows Europe/London and its verified local timestamp. The Senate tally is AP's contemporaneous account; direct retrieval of the Senate roll-call page failed. These votes do not themselves withdraw appropriated funds or enact a ban on the war."
+    },
+    {
+      "id": "2026-12-18-unifil-drawdown-resolution-2844",
+      "date_start": "2026-12-18",
+      "title": "Security Council sets UNIFIL's withdrawal terms, retaining limited tasks during 2027",
+      "summary": "The Security Council adopts Resolution 2844 by thirteen votes to none, with China and Russia abstaining. It authorizes limited UNIFIL activities during withdrawal while preserving the end of the mission's mandate on 31 December 2026.",
+      "context": "The decision addresses the security gap feared by Lebanon as peacekeepers leave after nearly five decades. It governs a transition during continuing Israel-Hezbollah tensions, without extending the existing mandate or settling the identity and powers of a successor arrangement.",
+      "details": [
+        "The French-drafted resolution keeps the previously agreed timetable for withdrawal during 2027. Reuters and AFP separately reported the adoption and the compromise over residual duties. UNIFIL's own notice identifies support for demining, explosive-ordnance disposal and engineering south of the Litani River, as well as maritime support and capacity-building for the Lebanese Navy.",
+        "The remaining reporting function concerns major developments south of the Litani, rather than the broader ceasefire-monitoring role contemplated in earlier drafts. Liaison with the Lebanese and Israeli armies is tied to deconflicting UNIFIL movements and permitted residual activities. Tasks depend on personnel safety and capacity; authorization is not proof they can all be performed throughout the withdrawal.",
+        "The Council intends to decide on future multilateral support by 31 March 2027. Lebanese Prime Minister Nawaf Salam welcomed the measure while saying it fell short of Lebanon's expectations; Israel welcomed ending the mission, and Hezbollah rejected the resolution. Those contrasting responses underline that a withdrawal framework is not a permanent ceasefire or an agreed replacement security force."
+      ],
+      "theatres": [
+        "Lebanon",
+        "Israel",
+        "United Nations"
+      ],
+      "actors": [
+        "UN Security Council",
+        "UNIFIL",
+        "Lebanese Armed Forces",
+        "France",
+        "United States",
+        "Israel",
+        "Hezbollah",
+        "Nawaf Salam"
+      ],
+      "category": [
+        "legal",
+        "diplomacy",
+        "peacekeeping",
+        "regional_security"
+      ],
+      "verification": "legal_diplomatic",
+      "importance": 5,
+      "theme": "diplomacy",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "url": "https://www.investing.com/news/world-news/un-security-council-backs-phased-unifil-exit-from-lebanon-5095451"
+        },
+        {
+          "publisher": "AFP via Arab News",
+          "title": "Security Council sets terms for UN peacekeepers’ exit from Lebanon, strips them of monitoring role",
+          "url": "https://www.arabnews.pk/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3010382"
+        },
+        {
+          "publisher": "UNIFIL",
+          "title": "Security Council adopts resolution 2844 (2026)",
+          "url": "https://unifil.unmissions.org/en/press-releases/security-council-adopts-resolution-2844-2026"
+        }
+      ],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=IjupSCUFHo4",
+          "caption": "AFP News Agency video report showing the Security Council vote on UNIFIL's residual tasks during withdrawal, published 18 December 2026.",
+          "credit": "AFP News Agency",
+          "platform": "YouTube"
+        }
+      ],
+      "reviewed_at": "2026-12-20",
+      "research_note": "Reuters and AFP articles were read directly. UNIFIL's 19 December primary notice was read in indexed text; direct retrieval failed. The vote occurred on 18 December. The exact YouTube URL, verified publisher, publication date and description were checked in search metadata; playback was unavailable."
+    },
+    {
+      "id": "2026-12-18-berlin-e4-r4-maritime-diplomacy",
+      "date_start": "2026-12-18",
+      "title": "European and regional powers issue a joint call to end maritime attacks after Berlin talks",
+      "summary": "Eight foreign ministers meet in Berlin and call for safe navigation through Hormuz and Bab el-Mandeb, an end to attacks on civilian infrastructure and commercial vessels, and continued diplomacy to prevent wider Gulf escalation.",
+      "context": "The E4-R4 process brings European powers together with states involved in regional mediation and security. It links the energy and shipping crises to Yemen and Gaza's humanitarian needs, but the meeting does not produce an accepted U.S.-Iran settlement or restore unrestricted passage.",
+      "details": [
+        "Germany hosted France, Britain and Italy alongside Egypt, Pakistan, Saudi Arabia and Turkey. Reuters and The National independently reported the meeting and its maritime-security focus. The ministers' concluding statement, published by Italy's foreign ministry, endorsed continuing diplomatic efforts and emphasized both freedom of navigation and respect for sovereignty over territorial waters.",
+        "The statement called for attacks on commercial shipping and civilian infrastructure to cease and welcomed defensive multilateral maritime initiatives. It condemned Houthi attacks, the siege of Taiz and obstruction of assistance, and demanded release of detained UN and humanitarian personnel. On Gaza, it urged rapid aid delivery, additional crossings and protection of civilians; these were demands, not independently verified improvements on the ground.",
+        "Iranian Foreign Minister Abbas Araghchi criticized the framing of the meeting, Reuters reported. The participants agreed to maintain coordination and meet again in Egypt in early 2027. That was a planned follow-up. Neither Washington nor Tehran was a signatory to the statement, and no new ceasefire or mutually agreed Hormuz operating procedure was announced."
+      ],
+      "theatres": [
+        "Germany",
+        "Iran",
+        "Strait of Hormuz",
+        "Bab el-Mandeb",
+        "Red Sea",
+        "Yemen",
+        "Gaza"
+      ],
+      "actors": [
+        "Germany",
+        "France",
+        "United Kingdom",
+        "Italy",
+        "Egypt",
+        "Pakistan",
+        "Saudi Arabia",
+        "Turkey",
+        "Abbas Araghchi"
+      ],
+      "category": [
+        "diplomacy",
+        "mediation",
+        "maritime",
+        "humanitarian"
+      ],
+      "verification": "legal_diplomatic",
+      "importance": 3,
+      "theme": "diplomacy",
+      "sources": [
+        {
+          "publisher": "Reuters via Internazionale",
+          "title": "Eight nations discuss shipping security in Berlin",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/britain-s-miliband-to-visit-berlin-on-friday-for-iran-talks"
+        },
+        {
+          "publisher": "The National",
+          "title": "Europeans host talks on Iran crisis",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/18/europeans-host-talks-on-iran-crisis/"
+        },
+        {
+          "publisher": "Italian Ministry of Foreign Affairs / E4-R4",
+          "title": "Joint statement of E4-R4, Berlin, 18 December 2026",
+          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/12/dichiarazione-congiunta-e4-r4-berlino-18-dicembre-2026/"
+        }
+      ],
+      "reviewed_at": "2026-12-20",
+      "research_note": "Reuters, The National and the complete published joint statement were read. Both newspapers independently document the meeting; the statement is primary evidence of its agreed positions. This consolidates the maritime and humanitarian diplomatic demands without presenting them as implemented outcomes."
     }
   ]
 }
